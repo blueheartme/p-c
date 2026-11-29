@@ -1,20 +1,7 @@
 {
-  "updated": "2026-11-28T16:33:21.812086",
+  "updated": "2026-11-29T05:05:22.539283",
   "count": 3,
   "configs": [
-    {
-      "type": "ss",
-      "address": "20.238.32.201",
-      "port": "443",
-      "method": "chacha20-ietf-poly1305",
-      "password": "FJRApmfuC3F14cFF",
-      "name": "YFZ 453 @Outline_Vpn",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGSlJBcG1mdUMzRjE0Y0ZG@20.238.32.201:443#YFZ%20453%20%40Outline_Vpn",
-      "ip": "20.238.32.201",
-      "country": "IE",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGSlJBcG1mdUMzRjE0Y0ZG@20.238.32.201:443#YFZ%20453%20%40Outline_Vpn"
-    },
     {
       "type": "ss",
       "address": "20.238.125.195",
@@ -40,6 +27,19 @@
       "country": "IE",
       "cdn": null,
       "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpSb0FSSkxUbE1KT0ZWSXVR@20.166.121.63:443#YFZ%20568%20%40Outline_Vpn"
+    },
+    {
+      "type": "ss",
+      "address": "20.238.32.201",
+      "port": "443",
+      "method": "chacha20-ietf-poly1305",
+      "password": "FJRApmfuC3F14cFF",
+      "name": "YFZ 453 @Outline_Vpn",
+      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGSlJBcG1mdUMzRjE0Y0ZG@20.238.32.201:443#YFZ%20453%20%40Outline_Vpn",
+      "ip": "20.238.32.201",
+      "country": "IE",
+      "cdn": null,
+      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGSlJBcG1mdUMzRjE0Y0ZG@20.238.32.201:443#YFZ%20453%20%40Outline_Vpn"
     }
   ]
 }
