@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-01T13:44:15.134961",
+  "updated": "2026-12-02T13:27:21.998571",
   "count": 4,
   "configs": [
+    {
+      "type": "ss",
+      "address": "57.131.27.21",
+      "port": "8388",
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321",
+      "name": "YFZ 601 @Outline_Vpn",
+      "original": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#YFZ%20601%20%40Outline_Vpn",
+      "ip": "57.131.27.21",
+      "country": "IT",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#YFZ%20601%20%40Outline_Vpn"
+    },
     {
       "type": "ss",
       "address": "185.164.175.81",
@@ -40,19 +53,6 @@
       "country": "IT",
       "cdn": null,
       "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuNHV5Z2p0cTU0cHoxb2l2@57.131.21.102:8080#%40i10VPN%C2%B2"
-    },
-    {
-      "type": "ss",
-      "address": "57.131.27.21",
-      "port": "8388",
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321",
-      "name": "YFZ 601 @Outline_Vpn",
-      "original": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#YFZ%20601%20%40Outline_Vpn",
-      "ip": "57.131.27.21",
-      "country": "IT",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#YFZ%20601%20%40Outline_Vpn"
     }
   ]
 }

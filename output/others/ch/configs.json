@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T13:44:15.148724",
-  "count": 3,
+  "updated": "2026-12-02T13:27:22.008835",
+  "count": 4,
   "configs": [
     {
       "type": "vless",
@@ -24,36 +24,49 @@
     },
     {
       "type": "ss",
+      "address": "23.166.88.189",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "YFZ 647 @Outline_Vpn",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#YFZ%20647%20%40Outline_Vpn",
+      "ip": "23.166.88.189",
+      "country": "CH",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#YFZ%20647%20%40Outline_Vpn"
+    },
+    {
+      "type": "ss",
       "address": "23.166.88.127",
       "port": "19999",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "YFZ 451 @Outline_Vpn",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#YFZ%20451%20%40Outline_Vpn",
+      "name": "YFZ 537 @Outline_Vpn",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#YFZ%20537%20%40Outline_Vpn",
       "ip": "23.166.88.127",
       "country": "CH",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#YFZ%20451%20%40Outline_Vpn"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#YFZ%20537%20%40Outline_Vpn"
     },
     {
       "type": "vless",
-      "address": "179.43.187.67",
+      "address": "45.90.59.15",
       "port": "443",
-      "id": "9dd38d60-e683-47c6-bd53-d71bdfee78f3",
-      "name": "YFZ 418 @Outline_Vpn",
+      "id": "3950b45e-740d-4dca-ac95-505ec8534592",
+      "name": "@filembad",
       "network": "tcp",
-      "sni": "portal.mavexa.ir",
-      "host": "",
-      "security": "tls",
-      "flow": "",
+      "sni": "www.cloudflare.com",
+      "host": "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://9dd38d60-e683-47c6-bd53-d71bdfee78f3@179.43.187.67:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=portal.mavexa.ir#vless-tcp-tls-CH%F0%9F%87%A8%F0%9F%87%AD-3",
-      "ip": "179.43.187.67",
+      "fingerprint": "chrome",
+      "original": "vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?security=reality&encryption=none&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=19253fae84102271#vless-xtls-rprx-vision-tcp-reality-chrome-CH%F0%9F%87%A8%F0%9F%87%AD-4",
+      "ip": "45.90.59.15",
       "country": "CH",
       "cdn": null,
-      "rebuilt": "vless://9dd38d60-e683-47c6-bd53-d71bdfee78f3@179.43.187.67:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=portal.mavexa.ir#vless-tcp-tls-CH%F0%9F%87%A8%F0%9F%87%AD-3"
+      "rebuilt": "vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?security=reality&encryption=none&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=19253fae84102271#vless-xtls-rprx-vision-tcp-reality-chrome-CH%F0%9F%87%A8%F0%9F%87%AD-4"
     }
   ]
 }
