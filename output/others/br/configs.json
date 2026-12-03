@@ -1,26 +1,21 @@
 {
-  "updated": "2026-11-26T18:01:51.821030",
+  "updated": "2026-12-03T17:44:01.566142",
   "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "platform117.golnamakcert.top",
-      "port": "80",
-      "id": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
-      "name": "@filembad",
-      "network": "ws",
-      "sni": "",
-      "host": "platform117.halalkhor.info",
-      "security": "none",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform117.golnamakcert.top:80?path=%2Fplatform117&security=none&encryption=none&host=platform117.halalkhor.info&type=ws#vless-ws-BR%F0%9F%87%A7%F0%9F%87%B7-1",
-      "ip": "202.61.73.205",
+      "type": "vmess",
+      "address": "103.88.232.55",
+      "port": "1270",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "نت ملی 50 گیگ 49 ت ! تست رایگان🤯TICKV2BOT@",
+      "network": "tcp",
+      "host": "",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiIxMDMuODguMjMyLjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUJS8J+Hp/Cfh7ctMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "ip": "103.88.232.55",
       "country": "BR",
       "cdn": null,
-      "rebuilt": "vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform117.golnamakcert.top:80?path=%2Fplatform117&security=none&encryption=none&host=platform117.halalkhor.info&type=ws#vless-ws-BR%F0%9F%87%A7%F0%9F%87%B7-1"
+      "rebuilt": "vmess://eyJhZGQiOiIxMDMuODguMjMyLjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUJS8J+Hp/Cfh7ctMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
     }
   ]
 }
