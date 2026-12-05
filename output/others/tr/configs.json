@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T05:41:01.242855",
-  "count": 6,
+  "updated": "2026-12-05T16:45:27.741247",
+  "count": 4,
   "configs": [
     {
       "type": "ss",
@@ -57,46 +57,6 @@
     },
     {
       "type": "vless",
-      "address": "game.celvixo.ir",
-      "port": "2087",
-      "id": "73f00a9c-284e-4666-1305-74fd18c98c84",
-      "name": "@filembad",
-      "network": "ws",
-      "sni": "",
-      "host": "cp.xelzano.ir",
-      "security": "none",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://73f00a9c-284e-4666-1305-74fd18c98c84@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws#vless-ws-TR%F0%9F%87%B9%F0%9F%87%B7-4",
-      "ip": "107.181.155.115",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "vless://73f00a9c-284e-4666-1305-74fd18c98c84@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws#vless-ws-TR%F0%9F%87%B9%F0%9F%87%B7-4"
-    },
-    {
-      "type": "vless",
-      "address": "homestead-walloping.sports-streams.org",
-      "port": "443",
-      "id": "bf7201b3-b159-4d9d-b519-6078a1c6f2f1",
-      "name": "🇨🇦@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
-      "network": "xhttp",
-      "sni": "www.gr-cdn.com",
-      "host": "www.gr-cdn.com",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://bf7201b3-b159-4d9d-b519-6078a1c6f2f1@homestead-walloping.sports-streams.org:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=www.gr-cdn.com&fp=chrome&type=xhttp&sni=www.gr-cdn.com#vless-xhttp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-5",
-      "ip": "87.120.106.147",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "vless://bf7201b3-b159-4d9d-b519-6078a1c6f2f1@homestead-walloping.sports-streams.org:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=www.gr-cdn.com&fp=chrome&type=xhttp&sni=www.gr-cdn.com#vless-xhttp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-5"
-    },
-    {
-      "type": "vless",
       "address": "tr.subscriptionservice.ir",
       "port": "8443",
       "id": "7249a946-068c-43f8-8ada-29b1868df1d8",
@@ -109,11 +69,11 @@
       "encryption": "mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk",
       "headerType": "http",
       "fingerprint": "",
-      "original": "vless://7249a946-068c-43f8-8ada-29b1868df1d8@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-6",
-      "ip": "107.181.155.208",
+      "original": "vless://7249a946-068c-43f8-8ada-29b1868df1d8@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-4",
+      "ip": "107.181.155.11",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://7249a946-068c-43f8-8ada-29b1868df1d8@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-6"
+      "rebuilt": "vless://7249a946-068c-43f8-8ada-29b1868df1d8@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-4"
     }
   ]
 }
