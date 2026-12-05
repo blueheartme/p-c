@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-04T22:57:27.600177",
-  "count": 4,
+  "updated": "2026-12-05T05:41:01.262755",
+  "count": 3,
   "configs": [
-    {
-      "type": "vless",
-      "address": "179.253.154.154",
-      "port": "443",
-      "id": "75fd076a-5374-466d-a41e-2c24ca577351",
-      "name": "YFZ 631 @Outline_Vpn",
-      "network": "tcp",
-      "sni": "reeltiles.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://75fd076a-5374-466d-a41e-2c24ca577351@179.253.154.154:443?security=reality&encryption=none&pbk=0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=reeltiles.com&sid=041a595c72d82db0#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-1",
-      "ip": "179.253.154.154",
-      "country": "SE",
-      "cdn": null,
-      "rebuilt": "vless://75fd076a-5374-466d-a41e-2c24ca577351@179.253.154.154:443?security=reality&encryption=none&pbk=0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=reeltiles.com&sid=041a595c72d82db0#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-1"
-    },
     {
       "type": "vless",
       "address": "31.77.144.255",
@@ -36,11 +16,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?mode=stream-one&path=%2Fxh&security=reality&encryption=none&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&host=www.amd.com&type=xhttp&sni=www.amd.com&sid=635a76c25a4b1820#vless-xhttp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-2",
+      "original": "vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?mode=stream-one&path=%2Fxh&security=reality&encryption=none&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&host=www.amd.com&type=xhttp&sni=www.amd.com&sid=635a76c25a4b1820#vless-xhttp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-1",
       "ip": "31.77.144.255",
       "country": "SE",
       "cdn": null,
-      "rebuilt": "vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?mode=stream-one&path=%2Fxh&security=reality&encryption=none&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&host=www.amd.com&type=xhttp&sni=www.amd.com&sid=635a76c25a4b1820#vless-xhttp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-2"
+      "rebuilt": "vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?mode=stream-one&path=%2Fxh&security=reality&encryption=none&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&host=www.amd.com&type=xhttp&sni=www.amd.com&sid=635a76c25a4b1820#vless-xhttp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-1"
     },
     {
       "type": "vmess",
@@ -51,31 +31,31 @@
       "network": "tcp",
       "host": "",
       "sni": "xmfhlpy.com",
-      "original": "vmess://eyJhZGQiOiI2Mi45My4xNjYuMTg0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVNF8J+HuPCfh6otMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "original": "vmess://eyJhZGQiOiI2Mi45My4xNjYuMTg0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVNF8J+HuPCfh6otMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
       "ip": "62.93.166.184",
       "country": "SE",
       "cdn": null,
-      "rebuilt": "vmess://eyJhZGQiOiI2Mi45My4xNjYuMTg0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVNF8J+HuPCfh6otMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
+      "rebuilt": "vmess://eyJhZGQiOiI2Mi45My4xNjYuMTg0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVNF8J+HuPCfh6otMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
     },
     {
       "type": "vless",
-      "address": "31.57.211.76",
-      "port": "8443",
-      "id": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
-      "name": "@filembad",
+      "address": "179.253.154.154",
+      "port": "443",
+      "id": "75fd076a-5374-466d-a41e-2c24ca577351",
+      "name": "YFZ 631 @Outline_Vpn",
       "network": "tcp",
-      "sni": "thumbs.larchstatic.com",
+      "sni": "reeltiles.com",
       "host": "",
       "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "none",
-      "headerType": "",
-      "fingerprint": "firefox",
-      "original": "vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.57.211.76:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8&security=reality&sid=441f606393768ae4&sni=thumbs.larchstatic.com&type=tcp#vless-xtls-rprx-vision-tcp-reality-firefox-SE%F0%9F%87%B8%F0%9F%87%AA-4",
-      "ip": "31.57.211.76",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://75fd076a-5374-466d-a41e-2c24ca577351@179.253.154.154:443?security=reality&encryption=none&pbk=0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=reeltiles.com&sid=041a595c72d82db0#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-3",
+      "ip": "179.253.154.154",
       "country": "SE",
       "cdn": null,
-      "rebuilt": "vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.57.211.76:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8&security=reality&sid=441f606393768ae4&sni=thumbs.larchstatic.com&type=tcp#vless-xtls-rprx-vision-tcp-reality-firefox-SE%F0%9F%87%B8%F0%9F%87%AA-4"
+      "rebuilt": "vless://75fd076a-5374-466d-a41e-2c24ca577351@179.253.154.154:443?security=reality&encryption=none&pbk=0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=reeltiles.com&sid=041a595c72d82db0#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-3"
     }
   ]
 }
