@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-06T16:46:02.933709",
-  "count": 3,
+  "updated": "2026-12-07T05:46:29.668521",
+  "count": 4,
   "configs": [
-    {
-      "type": "vless",
-      "address": "178.94.25.73",
-      "port": "10443",
-      "id": "2dacc738-5720-4824-b8bc-e3db57596ba7",
-      "name": "YFZ 508 @Outline_Vpn",
-      "network": "tcp",
-      "sni": "",
-      "host": "",
-      "security": "none",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://2dacc738-5720-4824-b8bc-e3db57596ba7@178.94.25.73:10443?security=none&encryption=none&headerType=none&type=tcp#vless-tcp-SG%F0%9F%87%B8%F0%9F%87%AC-1",
-      "ip": "178.94.25.73",
-      "country": "SG",
-      "cdn": null,
-      "rebuilt": "vless://2dacc738-5720-4824-b8bc-e3db57596ba7@178.94.25.73:10443?security=none&encryption=none&headerType=none&type=tcp#vless-tcp-SG%F0%9F%87%B8%F0%9F%87%AC-1"
-    },
     {
       "type": "ss",
       "address": "149.88.106.73",
@@ -47,6 +27,41 @@
       "country": "SG",
       "cdn": null,
       "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.74:19999#YFZ%20507%20%40Outline_Vpn"
+    },
+    {
+      "type": "vmess",
+      "address": "129.150.44.64",
+      "port": "46075",
+      "id": "da257e73-f02b-45ab-9916-7baf154c47a3",
+      "name": "@filembad",
+      "network": "ws",
+      "host": "",
+      "sni": "",
+      "original": "vmess://eyJhZGQiOiIxMjkuMTUwLjQ0LjY0IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiJkYTI1N2U3My1mMDJiLTQ1YWItOTkxNi03YmFmMTU0YzQ3YTMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvamhuZHNtbGFuajExMjIzIiwicG9ydCI6NDYwNzUsInBzIjoidm1lc3Mtd3MtYXV0by1TR/Cfh7jwn4esLTMiLCJ0bHMiOiIiLCJ0eXBlIjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiJ9",
+      "ip": "129.150.44.64",
+      "country": "SG",
+      "cdn": null,
+      "rebuilt": "vmess://eyJhZGQiOiIxMjkuMTUwLjQ0LjY0IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiJkYTI1N2U3My1mMDJiLTQ1YWItOTkxNi03YmFmMTU0YzQ3YTMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvamhuZHNtbGFuajExMjIzIiwicG9ydCI6NDYwNzUsInBzIjoidm1lc3Mtd3MtYXV0by1TR/Cfh7jwn4esLTMiLCJ0bHMiOiIiLCJ0eXBlIjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiJ9"
+    },
+    {
+      "type": "vless",
+      "address": "178.94.25.73",
+      "port": "10443",
+      "id": "2dacc738-5720-4824-b8bc-e3db57596ba7",
+      "name": "YFZ 508 @Outline_Vpn",
+      "network": "tcp",
+      "sni": "",
+      "host": "",
+      "security": "none",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://2dacc738-5720-4824-b8bc-e3db57596ba7@178.94.25.73:10443?security=none&encryption=none&headerType=none&type=tcp#vless-tcp-SG%F0%9F%87%B8%F0%9F%87%AC-4",
+      "ip": "178.94.25.73",
+      "country": "SG",
+      "cdn": null,
+      "rebuilt": "vless://2dacc738-5720-4824-b8bc-e3db57596ba7@178.94.25.73:10443?security=none&encryption=none&headerType=none&type=tcp#vless-tcp-SG%F0%9F%87%B8%F0%9F%87%AC-4"
     }
   ]
 }

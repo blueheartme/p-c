@@ -1,26 +1,20 @@
 {
-  "updated": "2026-11-28T16:33:21.809660",
+  "updated": "2026-12-07T05:46:29.681259",
   "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "kuruish.org",
+      "type": "trojan",
+      "address": "trus.moonfree.top",
       "port": "443",
-      "id": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "name": "@i10VPN⁸",
-      "network": "tcp",
-      "sni": "kuruish.org",
+      "password": "4863e1b2-ec2f-4c71-b862-ce533028e57e",
+      "name": "@filembad",
+      "sni": "",
       "host": "",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@kuruish.org:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#vless-tcp-tls-chrome-AU%F0%9F%87%A6%F0%9F%87%BA-1",
-      "ip": "82.117.225.12",
+      "original": "trojan://4863e1b2-ec2f-4c71-b862-ce533028e57e@trus.moonfree.top:443?security=tls#trojan-tcp-tls-AU%F0%9F%87%A6%F0%9F%87%BA-1",
+      "ip": "162.4.84.241",
       "country": "AU",
       "cdn": null,
-      "rebuilt": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@kuruish.org:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#vless-tcp-tls-chrome-AU%F0%9F%87%A6%F0%9F%87%BA-1"
+      "rebuilt": "trojan://4863e1b2-ec2f-4c71-b862-ce533028e57e@trus.moonfree.top:443?security=tls#trojan-tcp-tls-AU%F0%9F%87%A6%F0%9F%87%BA-1"
     }
   ]
 }

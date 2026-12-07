@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T16:46:02.929647",
-  "count": 5,
+  "updated": "2026-12-07T05:46:29.677934",
+  "count": 6,
   "configs": [
     {
       "type": "vless",
@@ -44,23 +44,23 @@
     },
     {
       "type": "vless",
-      "address": "185.155.55.2",
-      "port": "8443",
-      "id": "5c09e56b-f97f-4360-8f01-eb4d39202095",
+      "address": "st8.megabitvpn.org",
+      "port": "443",
+      "id": "224afcff-381c-4334-b24d-a03418c4a1ab",
       "name": "🔰 @prrofile_purple (تلگرام)",
       "network": "tcp",
-      "sni": "ee-nf.reddotcorp.org",
+      "sni": "st8.megabitvpn.org",
       "host": "",
       "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "firefox",
-      "original": "vless://5c09e56b-f97f-4360-8f01-eb4d39202095@185.155.55.2:8443?security=reality&encryption=none&pbk=ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ee-nf.reddotcorp.org&sid=661766b2bcef440a#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%8C%90-3",
-      "ip": "185.155.55.2",
+      "fingerprint": "chrome",
+      "original": "vless://224afcff-381c-4334-b24d-a03418c4a1ab@st8.megabitvpn.org:443?security=reality&encryption=none&pbk=5tezxuiTBTW6zee33DIc9Fq2N05efe0hB40pFEx3Aj8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=st8.megabitvpn.org&sid=e3115b559a55513c#vless-xtls-rprx-vision-tcp-reality-chrome-EE%F0%9F%8C%90-3",
+      "ip": "79.182.65.122",
       "country": "EE",
       "cdn": null,
-      "rebuilt": "vless://5c09e56b-f97f-4360-8f01-eb4d39202095@185.155.55.2:8443?security=reality&encryption=none&pbk=ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ee-nf.reddotcorp.org&sid=661766b2bcef440a#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%8C%90-3"
+      "rebuilt": "vless://224afcff-381c-4334-b24d-a03418c4a1ab@st8.megabitvpn.org:443?security=reality&encryption=none&pbk=5tezxuiTBTW6zee33DIc9Fq2N05efe0hB40pFEx3Aj8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=st8.megabitvpn.org&sid=e3115b559a55513c#vless-xtls-rprx-vision-tcp-reality-chrome-EE%F0%9F%8C%90-3"
     },
     {
       "type": "vless",
@@ -84,6 +84,26 @@
     },
     {
       "type": "vless",
+      "address": "185.155.55.2",
+      "port": "8443",
+      "id": "5c09e56b-f97f-4360-8f01-eb4d39202095",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "network": "tcp",
+      "sni": "ee-nf.reddotcorp.org",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://5c09e56b-f97f-4360-8f01-eb4d39202095@185.155.55.2:8443?security=reality&encryption=none&pbk=ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ee-nf.reddotcorp.org&sid=661766b2bcef440a#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%8C%90-5",
+      "ip": "185.155.55.2",
+      "country": "EE",
+      "cdn": null,
+      "rebuilt": "vless://5c09e56b-f97f-4360-8f01-eb4d39202095@185.155.55.2:8443?security=reality&encryption=none&pbk=ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ee-nf.reddotcorp.org&sid=661766b2bcef440a#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%8C%90-5"
+    },
+    {
+      "type": "vless",
       "address": "196.198.111.146",
       "port": "443",
       "id": "0173d52e-8e1b-4681-831e-11529677b72f",
@@ -96,11 +116,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "firefox",
-      "original": "vless://0173d52e-8e1b-4681-831e-11529677b72f@196.198.111.146:443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=cab-6b07048f.ferrin.uk#vless-xhttp-tls-firefox-EE%F0%9F%8C%90-5",
+      "original": "vless://0173d52e-8e1b-4681-831e-11529677b72f@196.198.111.146:443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=cab-6b07048f.ferrin.uk#vless-xhttp-tls-firefox-EE%F0%9F%8C%90-6",
       "ip": "196.198.111.146",
       "country": "EE",
       "cdn": null,
-      "rebuilt": "vless://0173d52e-8e1b-4681-831e-11529677b72f@196.198.111.146:443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=cab-6b07048f.ferrin.uk#vless-xhttp-tls-firefox-EE%F0%9F%8C%90-5"
+      "rebuilt": "vless://0173d52e-8e1b-4681-831e-11529677b72f@196.198.111.146:443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=cab-6b07048f.ferrin.uk#vless-xhttp-tls-firefox-EE%F0%9F%8C%90-6"
     }
   ]
 }
