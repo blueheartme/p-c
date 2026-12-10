@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-09T23:00:03.901348",
+  "updated": "2026-12-10T12:33:18.190388",
   "count": 2,
   "configs": [
-    {
-      "type": "vless",
-      "address": "194.87.45.118",
-      "port": "443",
-      "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-      "name": "@i10VPN⁹",
-      "network": "tcp",
-      "sni": "3146e2t.es15.h1clayd.shop",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&encryption=none&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&headerType=none&type=tcp&sni=3146e2t.es15.h1clayd.shop&sid=3989d4c92a195470#vless-tcp-reality-ES%F0%9F%8C%90-1",
-      "ip": "194.87.45.118",
-      "country": "ES",
-      "cdn": null,
-      "rebuilt": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&encryption=none&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&headerType=none&type=tcp&sni=3146e2t.es15.h1clayd.shop&sid=3989d4c92a195470#vless-tcp-reality-ES%F0%9F%8C%90-1"
-    },
     {
       "type": "vless",
       "address": "185.200.244.37",
@@ -36,11 +16,31 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@185.200.244.37:443?mode=auto&path=%2Fapi%2Fv2%2F7d94497a&security=reality&encryption=none&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&host=185.200.244.37&type=xhttp&sni=es1.green-tg.com&sid=0bf13fb706784403#vless-xhttp-reality-ES%F0%9F%8C%90-2",
+      "original": "vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@185.200.244.37:443?mode=auto&path=%2Fapi%2Fv2%2F7d94497a&security=reality&encryption=none&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&host=185.200.244.37&type=xhttp&sni=es1.green-tg.com&sid=0bf13fb706784403#vless-xhttp-reality-ES%F0%9F%8C%90-1",
       "ip": "185.200.244.37",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@185.200.244.37:443?mode=auto&path=%2Fapi%2Fv2%2F7d94497a&security=reality&encryption=none&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&host=185.200.244.37&type=xhttp&sni=es1.green-tg.com&sid=0bf13fb706784403#vless-xhttp-reality-ES%F0%9F%8C%90-2"
+      "rebuilt": "vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@185.200.244.37:443?mode=auto&path=%2Fapi%2Fv2%2F7d94497a&security=reality&encryption=none&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&host=185.200.244.37&type=xhttp&sni=es1.green-tg.com&sid=0bf13fb706784403#vless-xhttp-reality-ES%F0%9F%8C%90-1"
+    },
+    {
+      "type": "vless",
+      "address": "194.87.45.118",
+      "port": "443",
+      "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+      "name": "@i10VPN⁹",
+      "network": "tcp",
+      "sni": "3146e2t.es15.h1clayd.shop",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&encryption=none&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&headerType=none&type=tcp&sni=3146e2t.es15.h1clayd.shop&sid=3989d4c92a195470#vless-tcp-reality-ES%F0%9F%8C%90-2",
+      "ip": "194.87.45.118",
+      "country": "ES",
+      "cdn": null,
+      "rebuilt": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&encryption=none&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&headerType=none&type=tcp&sni=3146e2t.es15.h1clayd.shop&sid=3989d4c92a195470#vless-tcp-reality-ES%F0%9F%8C%90-2"
     }
   ]
 }
