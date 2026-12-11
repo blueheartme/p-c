@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-10T12:33:18.220046",
-  "count": 2,
+  "updated": "2026-12-11T07:53:53.415189",
+  "count": 1,
   "configs": [
-    {
-      "type": "vless",
-      "address": "46.28.67.55",
-      "port": "443",
-      "id": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "www.cloudflare.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "firefox",
-      "original": "vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&sid=d06d78e974491b6e&type=tcp&headerType=none#vless-xtls-rprx-vision-tcp-reality-firefox-RO%F0%9F%8C%90-1",
-      "ip": "46.28.67.55",
-      "country": "RO",
-      "cdn": null,
-      "rebuilt": "vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&sid=d06d78e974491b6e&type=tcp&headerType=none#vless-xtls-rprx-vision-tcp-reality-firefox-RO%F0%9F%8C%90-1"
-    },
     {
       "type": "ss",
       "address": "82.152.132.211",
