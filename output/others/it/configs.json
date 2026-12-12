@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T01:03:15.036718",
-  "count": 3,
+  "updated": "2026-12-12T23:36:54.062149",
+  "count": 4,
   "configs": [
     {
       "type": "ss",
@@ -14,6 +14,21 @@
       "country": "IT",
       "cdn": null,
       "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#YFZ%20544%20%40Outline_Vpn"
+    },
+    {
+      "type": "vmess",
+      "address": "104.105.80.64",
+      "port": "8082",
+      "id": "a04c3669-2855-1520-b327-d9c09b0c4784",
+      "name": "@filembad",
+      "network": "httpupgrade",
+      "host": "",
+      "sni": "",
+      "original": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by1odHRwdXBncmFkZS1JVPCfjJAtMiIsImFkZCI6IjEwNC4xMDUuODAuNjQiLCJwb3J0IjoiODA4MiIsImlkIjoiYTA0YzM2NjktMjg1NS0xNTIwLWIzMjctZDljMDliMGM0Nzg0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJodHRwdXBncmFkZSIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIvIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIwIiwidmNuIjoiIiwicGNzIjoiIn0=",
+      "ip": "104.105.80.64",
+      "country": "IT",
+      "cdn": null,
+      "rebuilt": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by1odHRwdXBncmFkZS1JVPCfjJAtMiIsImFkZCI6IjEwNC4xMDUuODAuNjQiLCJwb3J0IjoiODA4MiIsImlkIjoiYTA0YzM2NjktMjg1NS0xNTIwLWIzMjctZDljMDliMGM0Nzg0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJodHRwdXBncmFkZSIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIvIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIwIiwidmNuIjoiIiwicGNzIjoiIn0="
     },
     {
       "type": "ss",
