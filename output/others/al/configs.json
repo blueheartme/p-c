@@ -1,19 +1,26 @@
 {
-  "updated": "2026-11-24T07:57:47.084588",
+  "updated": "2026-12-12T01:03:15.050664",
   "count": 1,
   "configs": [
     {
-      "type": "ss",
-      "address": "130.49.189.158",
-      "port": "43558",
-      "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=",
+      "type": "vless",
+      "address": "130.49.189.27",
+      "port": "443",
+      "id": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
       "name": "@filembad",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#%40filembad",
-      "ip": "130.49.189.158",
+      "network": "grpc",
+      "sni": "dji.com",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=firefox&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#vless-grpc-reality-firefox-AL%F0%9F%8C%90-1",
+      "ip": "130.49.189.27",
       "country": "AL",
       "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#%40filembad"
+      "rebuilt": "vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=firefox&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#vless-grpc-reality-firefox-AL%F0%9F%8C%90-1"
     }
   ]
 }

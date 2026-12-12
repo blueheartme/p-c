@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-11T07:53:53.432384",
-  "count": 2,
+  "updated": "2026-12-12T01:03:15.049747",
+  "count": 1,
   "configs": [
-    {
-      "type": "vless",
-      "address": "5.199.174.89",
-      "port": "443",
-      "id": "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928",
-      "name": "@filembad",
-      "network": "grpc",
-      "sni": "ufw.org",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "firefox",
-      "original": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@5.199.174.89:443?security=reality&sni=ufw.org&fp=firefox&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&sid=595704f74eb6&type=grpc&serviceName=UserService&mode=gun&encryption=none#vless-grpc-reality-firefox-LT%F0%9F%8C%90-1",
-      "ip": "5.199.174.89",
-      "country": "LT",
-      "cdn": null,
-      "rebuilt": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@5.199.174.89:443?security=reality&sni=ufw.org&fp=firefox&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&sid=595704f74eb6&type=grpc&serviceName=UserService&mode=gun&encryption=none#vless-grpc-reality-firefox-LT%F0%9F%8C%90-1"
-    },
     {
       "type": "vless",
       "address": "84.32.209.118",
@@ -36,11 +16,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "",
-      "original": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%8C%90-2",
+      "original": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%8C%90-1",
       "ip": "84.32.209.118",
       "country": "LT",
       "cdn": null,
-      "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%8C%90-2"
+      "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%8C%90-1"
     }
   ]
 }

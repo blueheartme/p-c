@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-11T07:53:53.436764",
-  "count": 1,
+  "updated": "2026-12-12T01:03:15.033443",
+  "count": 2,
   "configs": [
+    {
+      "type": "vless",
+      "address": "fflush.ver3.ir",
+      "port": "9077",
+      "id": "a53f953a-d714-4bd0-b7bb-16a491256c2a",
+      "name": "@filembad",
+      "network": "xhttp",
+      "sni": "aws-us-west-2.amazon.com",
+      "host": "pps.gelatocafe.ir",
+      "security": "reality",
+      "flow": "",
+      "encryption": "mlkem768x25519plus.native.0rtt.og0ayhbmhoocbazs722pjoh_dl_jh-jv2wwosvzm4ys",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://a53f953a-d714-4bd0-b7bb-16a491256c2a@fflush.ver3.ir:9077?encryption=mlkem768x25519plus.native.0rtt.oG0AyhbMHooCbAZs722PjoH_dl_Jh-jV2wwosvZM4ys&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fm=%7B%22quicParams%22%3A%7B%22congestion%22%3A%22bbr%22%2C%22debug%22%3Afalse%2C%22disablePathMTUDiscovery%22%3Afalse%2C%22initConnectionReceiveWindow%22%3A20971520%2C%22initStreamReceiveWindow%22%3A8388608%2C%22keepAlivePeriod%22%3A10%2C%22maxConnectionReceiveWindow%22%3A20971520%2C%22maxIdleTimeout%22%3A30%2C%22maxIncomingStreams%22%3A1024%2C%22maxStreamReceiveWindow%22%3A8388608%7D%7D&fp=chrome&host=pps.gelatocafe.ir&mode=auto&path=%2Freoll&pbk=8YZDVpEt6vTCxOHV5VrgeqeBgYQoYHuiXRwdxPLC-Xo&security=reality&sid=2a&sni=aws-us-west-2.amazon.com&spx=%2F8ce3a22ac29943e&support-x25519mlkem768=true&type=xhttp&x_padding_bytes=100-1000#vless-mlkem768x25519plus.native.0rtt.og0ayhbmhoocbazs722pjoh_dl_jh-jv2wwosvzm4ys-xhttp-reality-chrome-HK%F0%9F%87%AD%F0%9F%87%B0-1",
+      "ip": "95.182.95.227",
+      "country": "HK",
+      "cdn": null,
+      "rebuilt": "vless://a53f953a-d714-4bd0-b7bb-16a491256c2a@fflush.ver3.ir:9077?encryption=mlkem768x25519plus.native.0rtt.oG0AyhbMHooCbAZs722PjoH_dl_Jh-jV2wwosvZM4ys&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fm=%7B%22quicParams%22%3A%7B%22congestion%22%3A%22bbr%22%2C%22debug%22%3Afalse%2C%22disablePathMTUDiscovery%22%3Afalse%2C%22initConnectionReceiveWindow%22%3A20971520%2C%22initStreamReceiveWindow%22%3A8388608%2C%22keepAlivePeriod%22%3A10%2C%22maxConnectionReceiveWindow%22%3A20971520%2C%22maxIdleTimeout%22%3A30%2C%22maxIncomingStreams%22%3A1024%2C%22maxStreamReceiveWindow%22%3A8388608%7D%7D&fp=chrome&host=pps.gelatocafe.ir&mode=auto&path=%2Freoll&pbk=8YZDVpEt6vTCxOHV5VrgeqeBgYQoYHuiXRwdxPLC-Xo&security=reality&sid=2a&sni=aws-us-west-2.amazon.com&spx=%2F8ce3a22ac29943e&support-x25519mlkem768=true&type=xhttp&x_padding_bytes=100-1000#vless-mlkem768x25519plus.native.0rtt.og0ayhbmhoocbazs722pjoh_dl_jh-jv2wwosvzm4ys-xhttp-reality-chrome-HK%F0%9F%87%AD%F0%9F%87%B0-1"
+    },
     {
       "type": "trojan",
       "address": "219.79.214.159",
@@ -10,11 +30,11 @@
       "name": "Hong Kong Netvigator",
       "sni": "t.me%2Fripaojiedian",
       "host": "",
-      "original": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-1",
+      "original": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-2",
       "ip": "219.79.214.159",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-1"
+      "rebuilt": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-2"
     }
   ]
 }
