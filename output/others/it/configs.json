@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-14T06:00:37.633940",
-  "count": 3,
+  "updated": "2026-12-15T04:20:50.119083",
+  "count": 2,
   "configs": [
+    {
+      "type": "ss",
+      "address": "185.164.175.81",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "Channel : @proxy_kafee",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#Channel%20%3A%20%40proxy_kafee",
+      "ip": "185.164.175.81",
+      "country": "IT",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#Channel%20%3A%20%40proxy_kafee"
+    },
     {
       "type": "ss",
       "address": "57.131.27.21",
@@ -14,39 +27,6 @@
       "country": "IT",
       "cdn": null,
       "rebuilt": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#YFZ%20601%20%40Outline_Vpn"
-    },
-    {
-      "type": "vless",
-      "address": "sos.v4.rnpteam.com",
-      "port": "443",
-      "id": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
-      "name": "@ir_IRANy 🔸1",
-      "network": "ws",
-      "sni": "force-xn.xelfona.ir",
-      "host": "force-xn.xelfona.ir",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&path=%2F&security=tls&encryption=none&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#vless-ws-tls-IT%F0%9F%8C%90-2",
-      "ip": "84.17.59.115",
-      "country": "IT",
-      "cdn": null,
-      "rebuilt": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&path=%2F&security=tls&encryption=none&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#vless-ws-tls-IT%F0%9F%8C%90-2"
-    },
-    {
-      "type": "ss",
-      "address": "57.131.21.102",
-      "port": "8080",
-      "method": "chacha20-ietf-poly1305",
-      "password": "8e4c3isovw8pjng4",
-      "name": "Channel : @proxy_kafee",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#Channel%20%3A%20%40proxy_kafee",
-      "ip": "57.131.21.102",
-      "country": "IT",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#Channel%20%3A%20%40proxy_kafee"
     }
   ]
 }
