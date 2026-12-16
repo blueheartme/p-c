@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-16T03:23:33.123466",
-  "count": 1,
+  "updated": "2026-12-16T18:36:02.794171",
+  "count": 2,
   "configs": [
+    {
+      "type": "ss",
+      "address": "185.164.175.81",
+      "port": "19999?type=tcp&headerType=none",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "@filembad",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999?type=tcp&headerType=none#%40filembad",
+      "ip": "185.164.175.81",
+      "country": "IT",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999?type=tcp&headerType=none#%40filembad"
+    },
     {
       "type": "ss",
       "address": "57.131.27.21",
