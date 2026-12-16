@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-27T17:46:35.841914",
+  "updated": "2026-12-16T03:23:33.119913",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "195.58.46.231",
-      "port": "443",
-      "id": "bbb945a6-7d16-4099-b802-d3a7ccebd3ca",
+      "address": "103.200.28.8",
+      "port": "25812",
+      "id": "893fdb90-b1a1-4235-8f0d-56aac1cfde9e",
       "name": "@filembad",
       "network": "grpc",
-      "sni": "node43.lmdscdn.ru",
-      "host": "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+      "sni": "cz2.jetstoreapp.ru",
+      "host": "",
       "security": "reality",
       "flow": "",
-      "encryption": "none",
+      "encryption": "",
       "headerType": "",
-      "fingerprint": "firefox",
-      "original": "vless://bbb945a6-7d16-4099-b802-d3a7ccebd3ca@195.58.46.231:443?security=reality&encryption=none&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&fp=firefox&type=grpc&serviceName=livestreamcontent&sni=node43.lmdscdn.ru&sid=b8abb26d3cfadcfb&authority=Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#vless-grpc-reality-firefox-CZ%F0%9F%8C%90-1",
-      "ip": "195.58.46.231",
+      "fingerprint": "",
+      "original": "vless://893fdb90-b1a1-4235-8f0d-56aac1cfde9e@103.200.28.8:25812?pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc#vless-grpc-reality-CZ%F0%9F%8C%90-1",
+      "ip": "103.200.28.8",
       "country": "CZ",
       "cdn": null,
-      "rebuilt": "vless://bbb945a6-7d16-4099-b802-d3a7ccebd3ca@195.58.46.231:443?security=reality&encryption=none&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&fp=firefox&type=grpc&serviceName=livestreamcontent&sni=node43.lmdscdn.ru&sid=b8abb26d3cfadcfb&authority=Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#vless-grpc-reality-firefox-CZ%F0%9F%8C%90-1"
+      "rebuilt": "vless://893fdb90-b1a1-4235-8f0d-56aac1cfde9e@103.200.28.8:25812?pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc#vless-grpc-reality-CZ%F0%9F%8C%90-1"
     }
   ]
 }
