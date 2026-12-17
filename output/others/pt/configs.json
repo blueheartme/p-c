@@ -1,26 +1,21 @@
 {
-  "updated": "2026-10-28T14:46:34.692034",
+  "updated": "2026-12-17T04:18:29.354985",
   "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "95.93.3.5",
-      "port": "80",
-      "id": "af33a49d-e9ff-486b-ba6c-5ee9e8ded6f5",
-      "name": "🆔 @mtproxy_lists <<< کانفیگ های بیشتر",
+      "type": "vmess",
+      "address": "185.222.203.6",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "🇵🇹PT_13_@proxy_kafee",
       "network": "tcp",
-      "sni": "",
       "host": "",
-      "security": "none",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://af33a49d-e9ff-486b-ba6c-5ee9e8ded6f5@95.93.3.5:80?security=none&encryption=none&headerType=none&type=tcp#vless-tcp-PT%F0%9F%8C%90-1",
-      "ip": "95.93.3.5",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiIxODUuMjIyLjIwMy42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1QVPCfjJAtMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "ip": "185.222.203.6",
       "country": "PT",
       "cdn": null,
-      "rebuilt": "vless://af33a49d-e9ff-486b-ba6c-5ee9e8ded6f5@95.93.3.5:80?security=none&encryption=none&headerType=none&type=tcp#vless-tcp-PT%F0%9F%8C%90-1"
+      "rebuilt": "vmess://eyJhZGQiOiIxODUuMjIyLjIwMy42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1QVPCfjJAtMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
     }
   ]
 }
