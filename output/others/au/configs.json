@@ -1,20 +1,19 @@
 {
-  "updated": "2026-12-07T05:46:29.681259",
+  "updated": "2026-12-17T20:13:53.547131",
   "count": 1,
   "configs": [
     {
-      "type": "trojan",
-      "address": "trus.moonfree.top",
-      "port": "443",
-      "password": "4863e1b2-ec2f-4c71-b862-ce533028e57e",
+      "type": "ss",
+      "address": "158.173.18.209",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "name": "@filembad",
-      "sni": "",
-      "host": "",
-      "original": "trojan://4863e1b2-ec2f-4c71-b862-ce533028e57e@trus.moonfree.top:443?security=tls#trojan-tcp-tls-AU%F0%9F%87%A6%F0%9F%87%BA-1",
-      "ip": "162.4.84.241",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#%40filembad",
+      "ip": "158.173.18.209",
       "country": "AU",
       "cdn": null,
-      "rebuilt": "trojan://4863e1b2-ec2f-4c71-b862-ce533028e57e@trus.moonfree.top:443?security=tls#trojan-tcp-tls-AU%F0%9F%87%A6%F0%9F%87%BA-1"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#%40filembad"
     }
   ]
 }
