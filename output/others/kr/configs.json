@@ -1,26 +1,21 @@
 {
-  "updated": "2026-12-14T06:00:37.641921",
+  "updated": "2026-12-18T03:39:09.563894",
   "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "168.107.36.135",
-      "port": "443",
-      "id": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "type": "vmess",
+      "address": "217.142.138.61",
+      "port": "80",
+      "id": "ac1b933d-afff-4487-93ef-f57130a55dff",
       "name": "@filembad",
-      "network": "ws",
-      "sni": "jp3.yohototo.top",
-      "host": "jp3.yohototo.top",
-      "security": "tls",
-      "flow": "",
-      "encryption": "",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@168.107.36.135:443?&security=tls&fp=chrome&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#vless-ws-tls-chrome-KR%F0%9F%87%B0%F0%9F%87%B7-1",
-      "ip": "168.107.36.135",
+      "network": "tcp",
+      "host": "",
+      "sni": "",
+      "original": "vmess://eyJhZGQiOiIyMTcuMTQyLjEzOC42MSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiYmF0Y2giOiIiLCJlY2hDb25maWdMaXN0IjoiIiwiZWNoU2VydmVyS2V5cyI6IiIsImZha2Vob3N0X2RvbWFpbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiYWMxYjkzM2QtYWZmZi00NDg3LTkzZWYtZjU3MTMwYTU1ZGZmIiwiaW50ZXJ2YWwiOiIiLCJsZW5ndGgiOiIiLCJtdXgiOiIiLCJtdXhDb25jdXJyZW5jeSI6IiIsIm5ldCI6InRjcCIsInBhY2tldHMiOiIiLCJwYXRoIjoiLyIsInBvcnQiOiI4MCIsInBzIjoidm1lc3MtYXV0by10Y3AtS1Lwn4ew8J+Hty0xIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJodHRwIiwidiI6IjIiLCJ4aHR0cF9leHRyYSI6IiJ9",
+      "ip": "217.142.138.61",
       "country": "KR",
       "cdn": null,
-      "rebuilt": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@168.107.36.135:443?&security=tls&fp=chrome&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#vless-ws-tls-chrome-KR%F0%9F%87%B0%F0%9F%87%B7-1"
+      "rebuilt": "vmess://eyJhZGQiOiIyMTcuMTQyLjEzOC42MSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiYmF0Y2giOiIiLCJlY2hDb25maWdMaXN0IjoiIiwiZWNoU2VydmVyS2V5cyI6IiIsImZha2Vob3N0X2RvbWFpbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiYWMxYjkzM2QtYWZmZi00NDg3LTkzZWYtZjU3MTMwYTU1ZGZmIiwiaW50ZXJ2YWwiOiIiLCJsZW5ndGgiOiIiLCJtdXgiOiIiLCJtdXhDb25jdXJyZW5jeSI6IiIsIm5ldCI6InRjcCIsInBhY2tldHMiOiIiLCJwYXRoIjoiLyIsInBvcnQiOiI4MCIsInBzIjoidm1lc3MtYXV0by10Y3AtS1Lwn4ew8J+Hty0xIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJodHRwIiwidiI6IjIiLCJ4aHR0cF9leHRyYSI6IiJ9"
     }
   ]
 }

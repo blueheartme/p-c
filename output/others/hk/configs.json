@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T20:13:53.502893",
-  "count": 1,
+  "updated": "2026-12-18T03:39:09.552774",
+  "count": 2,
   "configs": [
     {
       "type": "trojan",
@@ -15,6 +15,21 @@
       "country": "HK",
       "cdn": null,
       "rebuilt": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-1"
+    },
+    {
+      "type": "vmess",
+      "address": "47.76.57.83",
+      "port": "443",
+      "id": "f23bb427-c1f9-4373-876c-2f43e9f790f3",
+      "name": "@filembad",
+      "network": "ws",
+      "host": "vah4urdzl3jdx5r2.v.3dns.vip",
+      "sni": "vah4urdzl3jdx5r2.v.3dns.vip",
+      "original": "vmess://eyJhZGQiOiI0Ny43Ni41Ny44MyIsImFpZCI6MCwiaG9zdCI6InZhaDR1cmR6bDNqZHg1cjIudi4zZG5zLnZpcCIsImlkIjoiZjIzYmI0MjctYzFmOS00MzczLTg3NmMtMmY0M2U5Zjc5MGYzIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzLXZtZXNzIiwicG9ydCI6IjQ0MyIsInBzIjoidm1lc3Mtd3MtdGxzLUhL8J+HrfCfh7AtMiIsInNuaSI6InZhaDR1cmR6bDNqZHg1cjIudi4zZG5zLnZpcCIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "ip": "47.76.57.83",
+      "country": "HK",
+      "cdn": null,
+      "rebuilt": "vmess://eyJhZGQiOiI0Ny43Ni41Ny44MyIsImFpZCI6MCwiaG9zdCI6InZhaDR1cmR6bDNqZHg1cjIudi4zZG5zLnZpcCIsImlkIjoiZjIzYmI0MjctYzFmOS00MzczLTg3NmMtMmY0M2U5Zjc5MGYzIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzLXZtZXNzIiwicG9ydCI6IjQ0MyIsInBzIjoidm1lc3Mtd3MtdGxzLUhL8J+HrfCfh7AtMiIsInNuaSI6InZhaDR1cmR6bDNqZHg1cjIudi4zZG5zLnZpcCIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
     }
   ]
 }
