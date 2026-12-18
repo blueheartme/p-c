@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-06T04:43:25.136044",
+  "updated": "2026-12-18T14:37:56.931098",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "185.148.106.50",
-      "port": "8880",
-      "id": "6202b230-417c-4d8e-b624-0f71afa9c75d",
+      "address": "154.92.9.46",
+      "port": "443",
+      "id": "ec8a65ad-aafc-4095-9b8c-ea10890ca629",
       "name": "@filembad",
       "network": "ws",
-      "sni": "",
-      "host": "vms.lifetime54.workers.dev",
-      "security": "none",
+      "sni": "simorgh.hpcode.ir",
+      "host": "simorgh.hpcode.ir",
+      "security": "tls",
       "flow": "",
       "encryption": "none",
       "headerType": "",
-      "fingerprint": "",
-      "original": "vless://6202b230-417c-4d8e-b624-0f71afa9c75d@185.148.106.50:8880?security=none&type=ws&path=%2F&host=vms.lifetime54.workers.dev&ed=2560&packetEncoding=xudp&encryption=none#vless-ws-CY%F0%9F%8C%90-1",
-      "ip": "185.148.106.50",
+      "fingerprint": "firefox",
+      "original": "vless://ec8a65ad-aafc-4095-9b8c-ea10890ca629@154.92.9.46:443?path=%2FJavid-SHAH-KingRezaPahlavi%2F%3Fed%3D2560&security=tls&encryption=none&host=simorgh.hpcode.ir&fp=firefox&type=ws&sni=simorgh.hpcode.ir#vless-ws-tls-firefox-CY%F0%9F%8C%90-1",
+      "ip": "154.92.9.46",
       "country": "CY",
       "cdn": null,
-      "rebuilt": "vless://6202b230-417c-4d8e-b624-0f71afa9c75d@185.148.106.50:8880?security=none&type=ws&path=%2F&host=vms.lifetime54.workers.dev&ed=2560&packetEncoding=xudp&encryption=none#vless-ws-CY%F0%9F%8C%90-1"
+      "rebuilt": "vless://ec8a65ad-aafc-4095-9b8c-ea10890ca629@154.92.9.46:443?path=%2FJavid-SHAH-KingRezaPahlavi%2F%3Fed%3D2560&security=tls&encryption=none&host=simorgh.hpcode.ir&fp=firefox&type=ws&sni=simorgh.hpcode.ir#vless-ws-tls-firefox-CY%F0%9F%8C%90-1"
     }
   ]
 }

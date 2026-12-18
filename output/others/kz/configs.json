@@ -1,22 +1,7 @@
 {
-  "updated": "2026-12-18T03:39:09.558951",
-  "count": 3,
+  "updated": "2026-12-18T14:37:56.911351",
+  "count": 1,
   "configs": [
-    {
-      "type": "vmess",
-      "address": "91.224.74.35",
-      "port": "49600",
-      "id": "2ae94bac-b550-494a-9f02-0635ebf892a0",
-      "name": "@filembad",
-      "network": "tcp",
-      "host": "",
-      "sni": "",
-      "original": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by10Y3AtS1rwn4yQLTEiLCJhZGQiOiI5MS4yMjQuNzQuMzUiLCJwb3J0Ijo0OTYwMCwiaWQiOiIyYWU5NGJhYy1iNTUwLTQ5NGEtOWYwMi0wNjM1ZWJmODkyYTAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIn0=",
-      "ip": "91.224.74.35",
-      "country": "KZ",
-      "cdn": null,
-      "rebuilt": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by10Y3AtS1rwn4yQLTEiLCJhZGQiOiI5MS4yMjQuNzQuMzUiLCJwb3J0Ijo0OTYwMCwiaWQiOiIyYWU5NGJhYy1iNTUwLTQ5NGEtOWYwMi0wNjM1ZWJmODkyYTAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIn0="
-    },
     {
       "type": "vless",
       "address": "5.180.27.134",
@@ -31,26 +16,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?security=reality&encryption=none&pbk=qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz.koteika3528.dev&sid=36f3c7#vless-xtls-rprx-vision-tcp-reality-chrome-KZ%F0%9F%8C%90-2",
+      "original": "vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?security=reality&encryption=none&pbk=qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz.koteika3528.dev&sid=36f3c7#vless-xtls-rprx-vision-tcp-reality-chrome-KZ%F0%9F%8C%90-1",
       "ip": "5.180.27.134",
       "country": "KZ",
       "cdn": null,
-      "rebuilt": "vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?security=reality&encryption=none&pbk=qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz.koteika3528.dev&sid=36f3c7#vless-xtls-rprx-vision-tcp-reality-chrome-KZ%F0%9F%8C%90-2"
-    },
-    {
-      "type": "vmess",
-      "address": "3h-kazakhstan1.09vpn.com",
-      "port": "80",
-      "id": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "name": "@filembad",
-      "network": "ws",
-      "host": "3h-kazakhstan1.09vpn.com",
-      "sni": "",
-      "original": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by13cy1LWvCfjJAtMyIsImFkZCI6IjNoLWthemFraHN0YW4xLjA5dnBuLmNvbSIsInBvcnQiOiI4MCIsImlkIjoiNTY3ZjRiZTUtMTJhYi00MmUxLWI4ZDktZGI2ZmQxZmRkMzFjIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IjNoLWthemFraHN0YW4xLjA5dnBuLmNvbSIsInBhdGgiOiIvdm1lc3MvIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIwIiwidmNuIjoiIiwicGNzIjoiIn0=",
-      "ip": "38.107.234.57",
-      "country": "KZ",
-      "cdn": null,
-      "rebuilt": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by13cy1LWvCfjJAtMyIsImFkZCI6IjNoLWthemFraHN0YW4xLjA5dnBuLmNvbSIsInBvcnQiOiI4MCIsImlkIjoiNTY3ZjRiZTUtMTJhYi00MmUxLWI4ZDktZGI2ZmQxZmRkMzFjIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IjNoLWthemFraHN0YW4xLjA5dnBuLmNvbSIsInBhdGgiOiIvdm1lc3MvIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIwIiwidmNuIjoiIiwicGNzIjoiIn0="
+      "rebuilt": "vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?security=reality&encryption=none&pbk=qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz.koteika3528.dev&sid=36f3c7#vless-xtls-rprx-vision-tcp-reality-chrome-KZ%F0%9F%8C%90-1"
     }
   ]
 }
