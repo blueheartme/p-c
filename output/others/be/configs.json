@@ -1,22 +1,7 @@
 {
-  "updated": "2026-12-18T14:37:56.924776",
-  "count": 3,
+  "updated": "2026-12-18T20:16:28.873921",
+  "count": 2,
   "configs": [
-    {
-      "type": "vmess",
-      "address": "82.152.192.77",
-      "port": "11371",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "@filembad",
-      "network": "tcp",
-      "host": "",
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUJF8J+MkC0xIiwiYWRkIjoiODIuMTUyLjE5Mi43NyIsInBvcnQiOjExMzcxLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoieG1maGxweS5jb20ifQ==",
-      "ip": "82.152.192.77",
-      "country": "BE",
-      "cdn": null,
-      "rebuilt": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUJF8J+MkC0xIiwiYWRkIjoiODIuMTUyLjE5Mi43NyIsInBvcnQiOjExMzcxLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoieG1maGxweS5jb20ifQ=="
-    },
     {
       "type": "vmess",
       "address": "82.152.192.64",
@@ -26,26 +11,31 @@
       "network": "tcp",
       "host": "",
       "sni": "xmfhlpy.com",
-      "original": "vmess://eyJhZGQiOiI4Mi4xNTIuMTkyLjY0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1CRfCfjJAtMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "original": "vmess://eyJhZGQiOiI4Mi4xNTIuMTkyLjY0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1CRfCfjJAtMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
       "ip": "82.152.192.64",
       "country": "BE",
       "cdn": null,
-      "rebuilt": "vmess://eyJhZGQiOiI4Mi4xNTIuMTkyLjY0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1CRfCfjJAtMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
+      "rebuilt": "vmess://eyJhZGQiOiI4Mi4xNTIuMTkyLjY0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1CRfCfjJAtMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
     },
     {
-      "type": "vmess",
-      "address": "188.191.111.36",
-      "port": "11371",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "@filembad",
+      "type": "vless",
+      "address": "82.152.192.224",
+      "port": "52014",
+      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "name": "@proxy_kafee",
       "network": "tcp",
-      "host": "",
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJhZGQiOiIxODguMTkxLjExMS4zNiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtQkXwn4yQLTMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-      "ip": "188.191.111.36",
+      "sni": "cloudflare.com",
+      "host": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.224:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-firefox-BE%F0%9F%8C%90-2",
+      "ip": "82.152.192.224",
       "country": "BE",
       "cdn": null,
-      "rebuilt": "vmess://eyJhZGQiOiIxODguMTkxLjExMS4zNiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtQkXwn4yQLTMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.224:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-firefox-BE%F0%9F%8C%90-2"
     }
   ]
 }
