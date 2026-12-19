@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:46:32.001131",
+  "updated": "2026-12-19T19:29:28.737594",
   "count": 2,
   "configs": [
     {
@@ -18,17 +18,19 @@
       "rebuilt": "vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVJP8J+MkC0xIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
     },
     {
-      "type": "ss",
-      "address": "82.152.132.211",
-      "port": "8044",
-      "method": "chacha20-ietf-poly1305",
-      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f",
-      "name": "YFZ 642 @Outline_Vpn",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppUlFtSWtzd0ZvNU1mMUljcURIZUwzZ3lCMFpZTDQ5Zg@82.152.132.211:8044#YFZ%20642%20%40Outline_Vpn",
-      "ip": "82.152.132.211",
+      "type": "vmess",
+      "address": "172.111.130.6",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "host": "",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiIxNzIuMTExLjEzMC42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1ST/CfjJAtMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "ip": "172.111.130.6",
       "country": "RO",
       "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppUlFtSWtzd0ZvNU1mMUljcURIZUwzZ3lCMFpZTDQ5Zg@82.152.132.211:8044#YFZ%20642%20%40Outline_Vpn"
+      "rebuilt": "vmess://eyJhZGQiOiIxNzIuMTExLjEzMC42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1ST/CfjJAtMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
     }
   ]
 }

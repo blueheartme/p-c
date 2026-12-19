@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T13:46:32.004363",
-  "count": 5,
+  "updated": "2026-12-19T19:29:28.734464",
+  "count": 8,
   "configs": [
     {
       "type": "ss",
@@ -14,6 +14,26 @@
       "country": "ES",
       "cdn": null,
       "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#YFZ%20771%20%40Outline_Vpn"
+    },
+    {
+      "type": "vless",
+      "address": "93.177.115.88",
+      "port": "52014",
+      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "name": "@filembad",
+      "network": "tcp",
+      "sni": "cloudflare.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.88:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-ES%F0%9F%8C%90-2",
+      "ip": "93.177.115.88",
+      "country": "ES",
+      "cdn": null,
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.88:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-ES%F0%9F%8C%90-2"
     },
     {
       "type": "ss",
@@ -30,30 +50,30 @@
     },
     {
       "type": "vless",
-      "address": "151.247.78.52",
+      "address": "80.174.120.16",
       "port": "52014",
       "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "name": "@filembad",
       "network": "tcp",
       "sni": "cloudflare.com",
-      "host": "cloudflare.com",
+      "host": "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI",
       "security": "reality",
       "flow": "xtls-rprx-vision",
-      "encryption": "",
+      "encryption": "none",
       "headerType": "none",
-      "fingerprint": "random",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.78.52:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#vless-xtls-rprx-vision-tcp-reality-random-ES%F0%9F%8C%90-3",
-      "ip": "151.247.78.52",
+      "fingerprint": "",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-ES%F0%9F%8C%90-4",
+      "ip": "80.174.120.16",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.78.52:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#vless-xtls-rprx-vision-tcp-reality-random-ES%F0%9F%8C%90-3"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-ES%F0%9F%8C%90-4"
     },
     {
       "type": "vless",
-      "address": "80.174.120.16",
+      "address": "93.177.115.97",
       "port": "52014",
       "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "name": "@",
+      "name": "🇩🇪@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
       "network": "tcp",
       "sni": "cloudflare.com",
       "host": "",
@@ -61,12 +81,27 @@
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-ES%F0%9F%8C%90-4",
-      "ip": "80.174.120.16",
+      "fingerprint": "chrome",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.97:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-ES%F0%9F%8C%90-5",
+      "ip": "93.177.115.97",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-ES%F0%9F%8C%90-4"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.97:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-ES%F0%9F%8C%90-5"
+    },
+    {
+      "type": "vmess",
+      "address": "93.177.115.42",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "host": "",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiI5My4xNzcuMTE1LjQyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1FU/CfjJAtNiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "ip": "93.177.115.42",
+      "country": "ES",
+      "cdn": null,
+      "rebuilt": "vmess://eyJhZGQiOiI5My4xNzcuMTE1LjQyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1FU/CfjJAtNiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
     },
     {
       "type": "ss",
@@ -80,6 +115,26 @@
       "country": "ES",
       "cdn": null,
       "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@93.177.115.45:19999#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29"
+    },
+    {
+      "type": "vless",
+      "address": "93.177.115.79",
+      "port": "52014",
+      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "name": "🇧🇻@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
+      "network": "tcp",
+      "sni": "cloudflare.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.79:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-ES%F0%9F%8C%90-8",
+      "ip": "93.177.115.79",
+      "country": "ES",
+      "cdn": null,
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.79:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-ES%F0%9F%8C%90-8"
     }
   ]
 }

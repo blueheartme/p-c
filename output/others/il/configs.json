@@ -1,26 +1,21 @@
 {
-  "updated": "2026-11-14T14:42:30.706553",
+  "updated": "2026-12-19T19:29:28.740377",
   "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "77.91.69.169",
-      "port": "19226",
-      "id": "f0b144bd-4c44-440d-b630-d79ec82cad3a",
-      "name": "YFZ 198 @Outline_Vpn",
+      "type": "vmess",
+      "address": "169.150.248.97",
+      "port": "1270",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "@filembad",
       "network": "tcp",
-      "sni": "yahoo.com",
       "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://f0b144bd-4c44-440d-b630-d79ec82cad3a@77.91.69.169:19226?security=reality&encryption=none&pbk=PQjgf7GxBd2tDXf0zl9Z5rTZo7LdsWj0hGZLH-lJ-Uk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=7c#vless-xtls-rprx-vision-tcp-reality-chrome-IL%F0%9F%8C%90-1",
-      "ip": "77.91.69.169",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiIxNjkuMTUwLjI0OC45NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1JTPCfjJAtMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "ip": "169.150.248.97",
       "country": "IL",
       "cdn": null,
-      "rebuilt": "vless://f0b144bd-4c44-440d-b630-d79ec82cad3a@77.91.69.169:19226?security=reality&encryption=none&pbk=PQjgf7GxBd2tDXf0zl9Z5rTZo7LdsWj0hGZLH-lJ-Uk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=7c#vless-xtls-rprx-vision-tcp-reality-chrome-IL%F0%9F%8C%90-1"
+      "rebuilt": "vmess://eyJhZGQiOiIxNjkuMTUwLjI0OC45NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1JTPCfjJAtMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
     }
   ]
 }
