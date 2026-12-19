@@ -1,33 +1,7 @@
 {
-  "updated": "2026-12-18T20:16:28.872677",
-  "count": 3,
+  "updated": "2026-12-19T03:33:19.908946",
+  "count": 2,
   "configs": [
-    {
-      "type": "ss",
-      "address": "57.131.21.102",
-      "port": "8080",
-      "method": "chacha20-ietf-poly1305",
-      "password": "8e4c3isovw8pjng4",
-      "name": "@filembad",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#%40filembad",
-      "ip": "57.131.21.102",
-      "country": "IT",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#%40filembad"
-    },
-    {
-      "type": "ss",
-      "address": "185.164.175.81",
-      "port": "19999",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "YFZ 803 @Outline_Vpn",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#YFZ%20803%20%40Outline_Vpn",
-      "ip": "185.164.175.81",
-      "country": "IT",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#YFZ%20803%20%40Outline_Vpn"
-    },
     {
       "type": "vless",
       "address": "81.22.36.16",
@@ -42,11 +16,24 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@81.22.36.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-IT%F0%9F%8C%90-3",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@81.22.36.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-IT%F0%9F%8C%90-1",
       "ip": "81.22.36.16",
       "country": "IT",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@81.22.36.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-IT%F0%9F%8C%90-3"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@81.22.36.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-IT%F0%9F%8C%90-1"
+    },
+    {
+      "type": "ss",
+      "address": "185.164.175.81",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "YFZ 803 @Outline_Vpn",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#YFZ%20803%20%40Outline_Vpn",
+      "ip": "185.164.175.81",
+      "country": "IT",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#YFZ%20803%20%40Outline_Vpn"
     }
   ]
 }

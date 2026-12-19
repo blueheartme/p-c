@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T20:16:28.868048",
-  "count": 1,
+  "updated": "2026-12-19T03:33:19.906566",
+  "count": 2,
   "configs": [
     {
       "type": "ss",
@@ -14,6 +14,26 @@
       "country": "CA",
       "cdn": null,
       "rebuilt": "ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#%F0%9F%87%A8%F0%9F%87%A6Canada+-%3E+%F0%9F%87%A8%F0%9F%87%A6Canada+%E2%9A%A1@DeamNet_Proxy"
+    },
+    {
+      "type": "vless",
+      "address": "178.93.212.142",
+      "port": "52014",
+      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "name": "@filembad",
+      "network": "tcp",
+      "sni": "cloudflare.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.142:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-firefox-CA%F0%9F%87%A8%F0%9F%87%A6-2",
+      "ip": "178.93.212.142",
+      "country": "CA",
+      "cdn": null,
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.142:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-firefox-CA%F0%9F%87%A8%F0%9F%87%A6-2"
     }
   ]
 }
