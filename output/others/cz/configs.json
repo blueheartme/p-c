@@ -1,39 +1,19 @@
 {
-  "updated": "2026-12-20T03:16:22.658306",
-  "count": 2,
+  "updated": "2026-12-20T19:44:35.738119",
+  "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "sos.v4.rnpteam.com",
-      "port": "443",
-      "id": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
-      "name": "اگه میخوای قطع نشی جوین شو : @farsiproxy",
-      "network": "ws",
-      "sni": "force-xn.xelfona.ir",
-      "host": "force-xn.xelfona.ir",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&path=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#vless-ws-tls-CZ%F0%9F%8C%90-1",
-      "ip": "185.180.14.250",
-      "country": "CZ",
-      "cdn": null,
-      "rebuilt": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&path=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#vless-ws-tls-CZ%F0%9F%8C%90-1"
-    },
-    {
       "type": "ss",
-      "address": "212.102.38.88",
-      "port": "443",
-      "method": "aes-256-cfb",
-      "password": "asdKkaskJKfnsa",
+      "address": "91.146.124.9",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "name": "@filembad",
-      "original": "ss://YWVzLTI1Ni1jZmI6YXNkS2thc2tKS2Zuc2E=@212.102.38.88:443#%40filembad",
-      "ip": "212.102.38.88",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.146.124.9:19999#%40filembad",
+      "ip": "91.146.124.9",
       "country": "CZ",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6YXNkS2thc2tKS2Zuc2E=@212.102.38.88:443#%40filembad"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.146.124.9:19999#%40filembad"
     }
   ]
 }
