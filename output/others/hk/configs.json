@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T19:29:28.738393",
-  "count": 1,
+  "updated": "2026-12-20T03:16:22.655244",
+  "count": 2,
   "configs": [
     {
       "type": "trojan",
@@ -15,6 +15,20 @@
       "country": "HK",
       "cdn": null,
       "rebuilt": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-1"
+    },
+    {
+      "type": "trojan",
+      "address": "krhtybay.catcat321.com",
+      "port": "20061",
+      "password": "7e70223b-f331-41d5-9313-02b8d2df2885",
+      "name": "🇭🇰Hong+Kong+⚡@DeamNet_Proxy",
+      "sni": "hk.catxstar.com",
+      "host": "",
+      "original": "trojan://7e70223b-f331-41d5-9313-02b8d2df2885@krhtybay.catcat321.com:20061?type=raw&security=tls&sni=hk.catxstar.com&alpn=http%2F1.1&fp=chrome&headertype=none#trojan-raw-tls-HK%F0%9F%87%AD%F0%9F%87%B0-2",
+      "ip": "45.67.201.112",
+      "country": "HK",
+      "cdn": null,
+      "rebuilt": "trojan://7e70223b-f331-41d5-9313-02b8d2df2885@krhtybay.catcat321.com:20061?type=raw&security=tls&sni=hk.catxstar.com&alpn=http%2F1.1&fp=chrome&headertype=none#trojan-raw-tls-HK%F0%9F%87%AD%F0%9F%87%B0-2"
     }
   ]
 }
