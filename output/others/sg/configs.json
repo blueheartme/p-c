@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-20T03:16:22.664761",
+  "updated": "2026-12-20T14:00:23.405494",
   "count": 3,
   "configs": [
-    {
-      "type": "vless",
-      "address": "66.90.116.78",
-      "port": "443",
-      "id": "29fa207c-e157-4aac-b0fb-1eda28031788",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "www.apple.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "",
-      "headerType": "",
-      "fingerprint": "random",
-      "original": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&fp=random&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#vless-xtls-rprx-vision-tcp-reality-random-SG%F0%9F%87%B8%F0%9F%87%AC-1",
-      "ip": "66.90.116.78",
-      "country": "SG",
-      "cdn": null,
-      "rebuilt": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&fp=random&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#vless-xtls-rprx-vision-tcp-reality-random-SG%F0%9F%87%B8%F0%9F%87%AC-1"
-    },
     {
       "type": "vless",
       "address": "163.128.98.104",
@@ -36,11 +16,31 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "",
-      "original": "vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=147ee475565ba91c#vless-xtls-rprx-vision-tcp-reality-SG%F0%9F%87%B8%F0%9F%87%AC-2",
+      "original": "vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=147ee475565ba91c#vless-xtls-rprx-vision-tcp-reality-SG%F0%9F%87%B8%F0%9F%87%AC-1",
       "ip": "163.128.98.104",
       "country": "SG",
       "cdn": null,
-      "rebuilt": "vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=147ee475565ba91c#vless-xtls-rprx-vision-tcp-reality-SG%F0%9F%87%B8%F0%9F%87%AC-2"
+      "rebuilt": "vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=147ee475565ba91c#vless-xtls-rprx-vision-tcp-reality-SG%F0%9F%87%B8%F0%9F%87%AC-1"
+    },
+    {
+      "type": "vless",
+      "address": "bsay.de",
+      "port": "443",
+      "id": "f40009f7-6cd8-41a7-86cd-d7f59509c05e",
+      "name": "@filembad",
+      "network": "ws",
+      "sni": "bsay.de",
+      "host": "botw.ircloud.space",
+      "security": "tls",
+      "flow": "",
+      "encryption": "mlkem768x25519plus.native.0rtt.niwkhrnmfyego7eky162snqmyl-fqopgeowvaxqkhf4",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#vless-mlkem768x25519plus.native.0rtt.niwkhrnmfyego7eky162snqmyl-fqopgeowvaxqkhf4-ws-tls-chrome-SG%F0%9F%87%B8%F0%9F%87%AC-2",
+      "ip": "43.174.246.25",
+      "country": "SG",
+      "cdn": null,
+      "rebuilt": "vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#vless-mlkem768x25519plus.native.0rtt.niwkhrnmfyego7eky162snqmyl-fqopgeowvaxqkhf4-ws-tls-chrome-SG%F0%9F%87%B8%F0%9F%87%AC-2"
     },
     {
       "type": "vless",
