@@ -1,19 +1,21 @@
 {
-  "updated": "2026-12-20T19:44:35.734182",
+  "updated": "2026-12-21T03:38:01.866807",
   "count": 1,
   "configs": [
     {
-      "type": "ss",
-      "address": "54.39.96.233",
-      "port": "8080",
-      "method": "chacha20-ietf-poly1305",
-      "password": "gpw3chbi1bquce0s",
+      "type": "vmess",
+      "address": "shopify.com",
+      "port": "80",
+      "id": "36bd9969-bb96-4bdd-a6df-960bbd8e4439",
       "name": "@filembad",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpncHczY2hiaTFicXVjZTBz@54.39.96.233:8080#%40filembad",
-      "ip": "54.39.96.233",
+      "network": "ws",
+      "host": "tguk.cloudflare.quest",
+      "sni": "",
+      "original": "vmess://eyJhZGQiOiJzaG9waWZ5LmNvbSIsImFpZCI6MCwiaG9zdCI6InRndWsuY2xvdWRmbGFyZS5xdWVzdCIsImlkIjoiMzZiZDk5NjktYmI5Ni00YmRkLWE2ZGYtOTYwYmJkOGU0NDM5IiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBvcnQiOjgwLCJwcyI6InZtZXNzLXdzLWF1dG8tQ0Hwn4eo8J+Hpi0xIiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==",
+      "ip": "23.227.38.33",
       "country": "CA",
       "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpncHczY2hiaTFicXVjZTBz@54.39.96.233:8080#%40filembad"
+      "rebuilt": "vmess://eyJhZGQiOiJzaG9waWZ5LmNvbSIsImFpZCI6MCwiaG9zdCI6InRndWsuY2xvdWRmbGFyZS5xdWVzdCIsImlkIjoiMzZiZDk5NjktYmI5Ni00YmRkLWE2ZGYtOTYwYmJkOGU0NDM5IiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBvcnQiOjgwLCJwcyI6InZtZXNzLXdzLWF1dG8tQ0Hwn4eo8J+Hpi0xIiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ=="
     }
   ]
 }
