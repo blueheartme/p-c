@@ -1,21 +1,26 @@
 {
-  "updated": "2026-12-19T19:29:28.738738",
+  "updated": "2026-12-22T21:12:51.452728",
   "count": 1,
   "configs": [
     {
-      "type": "vmess",
-      "address": "132.145.80.230",
-      "port": "80",
-      "id": "5155860e-d07d-46c3-9128-3afbd84626c7",
+      "type": "vless",
+      "address": "43.202.66.64",
+      "port": "443",
+      "id": "7e68e32f-8015-4f37-9082-70e8b0b58043",
       "name": "@filembad",
-      "network": "ws",
-      "host": "132.145.80.230",
-      "sni": "",
-      "original": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by13cy1LUvCfh7Dwn4e3LTEiLCJhZGQiOiIxMzIuMTQ1LjgwLjIzMCIsInBvcnQiOiI4MCIsImlkIjoiNTE1NTg2MGUtZDA3ZC00NmMzLTkxMjgtM2FmYmQ4NDYyNmM3IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJob3N0IjoiMTMyLjE0NS44MC4yMzAiLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIiLCJwY3MiOiIiLCJ2Y24iOiIiLCJlY2giOiIiLCJwcXYiOiIifQ==",
-      "ip": "132.145.80.230",
+      "network": "tcp",
+      "sni": "bitsoopai.com",
+      "host": "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://7e68e32f-8015-4f37-9082-70e8b0b58043@43.202.66.64:443?security=reality&encryption=none&pbk=DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=bitsoopai.com&sid=e04a526b0b09c765#vless-xtls-rprx-vision-tcp-reality-chrome-KR%F0%9F%87%B0%F0%9F%87%B7-1",
+      "ip": "43.202.66.64",
       "country": "KR",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by13cy1LUvCfh7Dwn4e3LTEiLCJhZGQiOiIxMzIuMTQ1LjgwLjIzMCIsInBvcnQiOiI4MCIsImlkIjoiNTE1NTg2MGUtZDA3ZC00NmMzLTkxMjgtM2FmYmQ4NDYyNmM3IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJob3N0IjoiMTMyLjE0NS44MC4yMzAiLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIiLCJwY3MiOiIiLCJ2Y24iOiIiLCJlY2giOiIiLCJwcXYiOiIifQ=="
+      "rebuilt": "vless://7e68e32f-8015-4f37-9082-70e8b0b58043@43.202.66.64:443?security=reality&encryption=none&pbk=DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=bitsoopai.com&sid=e04a526b0b09c765#vless-xtls-rprx-vision-tcp-reality-chrome-KR%F0%9F%87%B0%F0%9F%87%B7-1"
     }
   ]
 }

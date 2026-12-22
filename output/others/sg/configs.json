@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T15:29:42.843486",
-  "count": 4,
+  "updated": "2026-12-22T21:12:51.434388",
+  "count": 5,
   "configs": [
     {
       "type": "vless",
@@ -24,6 +24,26 @@
     },
     {
       "type": "vless",
+      "address": "163.128.98.245",
+      "port": "443",
+      "id": "999ccd5a-7f5d-4cd2-8686-176bb0dc507b",
+      "name": "@filembad",
+      "network": "tcp",
+      "sni": "www.apple.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "safari",
+      "original": "vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&alpn=networld_vpn-channel%40.networld_vpn-channel%40.networld_vpn-channel%40.networld_vpn-channel%40.networld_vpn-channel%40.networld_vpn-channel%40.networld_vpn-&fp=safari&security=reality&pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&sid=f85930b7b7fd1b57#vless-xtls-rprx-vision-tcp-reality-safari-SG%F0%9F%87%B8%F0%9F%87%AC-2",
+      "ip": "163.128.98.245",
+      "country": "SG",
+      "cdn": null,
+      "rebuilt": "vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&alpn=networld_vpn-channel%40.networld_vpn-channel%40.networld_vpn-channel%40.networld_vpn-channel%40.networld_vpn-channel%40.networld_vpn-channel%40.networld_vpn-&fp=safari&security=reality&pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&sid=f85930b7b7fd1b57#vless-xtls-rprx-vision-tcp-reality-safari-SG%F0%9F%87%B8%F0%9F%87%AC-2"
+    },
+    {
+      "type": "vless",
       "address": "149.88.106.72",
       "port": "52014",
       "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -36,31 +56,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "random",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---i10VPN&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-SG%F0%9F%87%B8%F0%9F%87%AC-2",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---i10VPN&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-SG%F0%9F%87%B8%F0%9F%87%AC-3",
       "ip": "149.88.106.72",
       "country": "SG",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---i10VPN&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-SG%F0%9F%87%B8%F0%9F%87%AC-2"
-    },
-    {
-      "type": "vless",
-      "address": "142.91.101.39",
-      "port": "627",
-      "id": "c6395e12-45a4-48db-9169-16264f6da764",
-      "name": "🇸🇬Singapore+->+🇸🇬Singapore+⚡@DeamNet_Proxy",
-      "network": "ws",
-      "sni": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev",
-      "host": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://c6395e12-45a4-48db-9169-16264f6da764@142.91.101.39:627?encryption=none&type=ws&security=tls&sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&fp=chrome&host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&path=%2F@Marisa_kristi#vless-ws-tls-chrome-SG%F0%9F%87%B8%F0%9F%87%AC-3",
-      "ip": "142.91.101.39",
-      "country": "SG",
-      "cdn": null,
-      "rebuilt": "vless://c6395e12-45a4-48db-9169-16264f6da764@142.91.101.39:627?encryption=none&type=ws&security=tls&sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&fp=chrome&host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&path=%2F@Marisa_kristi#vless-ws-tls-chrome-SG%F0%9F%87%B8%F0%9F%87%AC-3"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---i10VPN&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-SG%F0%9F%87%B8%F0%9F%87%AC-3"
     },
     {
       "type": "vless",
@@ -81,6 +81,26 @@
       "country": "SG",
       "cdn": null,
       "rebuilt": "vless://259253f0-1c3e-42e3-a12e-2badd0a1f5bb@142.91.101.39:627?encryption=none&type=ws&security=tls&sni=3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev&fp=chrome&host=3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev&path=%2F@Marisa_kristi#vless-ws-tls-chrome-SG%F0%9F%87%B8%F0%9F%87%AC-4"
+    },
+    {
+      "type": "vless",
+      "address": "142.91.101.39",
+      "port": "627",
+      "id": "c6395e12-45a4-48db-9169-16264f6da764",
+      "name": "🇸🇬Singapore+->+🇸🇬Singapore+⚡@DeamNet_Proxy",
+      "network": "ws",
+      "sni": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev",
+      "host": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://c6395e12-45a4-48db-9169-16264f6da764@142.91.101.39:627?encryption=none&type=ws&security=tls&sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&fp=chrome&host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&path=%2F@Marisa_kristi#vless-ws-tls-chrome-SG%F0%9F%87%B8%F0%9F%87%AC-5",
+      "ip": "142.91.101.39",
+      "country": "SG",
+      "cdn": null,
+      "rebuilt": "vless://c6395e12-45a4-48db-9169-16264f6da764@142.91.101.39:627?encryption=none&type=ws&security=tls&sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&fp=chrome&host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&path=%2F@Marisa_kristi#vless-ws-tls-chrome-SG%F0%9F%87%B8%F0%9F%87%AC-5"
     }
   ]
 }

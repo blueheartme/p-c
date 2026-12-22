@@ -1,26 +1,21 @@
 {
-  "updated": "2026-12-14T06:00:37.642847",
+  "updated": "2026-12-22T21:12:51.459874",
   "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "157.137.238.218",
-      "port": "62145",
-      "id": "8fb65472-5957-4f64-ba2d-b5812b2f155a",
+      "type": "vmess",
+      "address": "78.105.114.15",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "name": "@filembad",
       "network": "tcp",
-      "sni": "",
       "host": "",
-      "security": "",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.218:62145?security=&encryption=none&headerType=&type=tcp#vless-tcp-CO%F0%9F%8C%90-1",
-      "ip": "157.137.238.218",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiI3OC4xMDUuMTE0LjE1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtQ0/wn4yQLTEiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+      "ip": "78.105.114.15",
       "country": "CO",
       "cdn": null,
-      "rebuilt": "vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.218:62145?security=&encryption=none&headerType=&type=tcp#vless-tcp-CO%F0%9F%8C%90-1"
+      "rebuilt": "vmess://eyJhZGQiOiI3OC4xMDUuMTE0LjE1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtQ0/wn4yQLTEiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
     }
   ]
 }
