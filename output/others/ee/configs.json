@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T17:29:09.041837",
-  "count": 2,
+  "updated": "2026-12-22T05:10:49.396413",
+  "count": 3,
   "configs": [
     {
       "type": "vless",
@@ -41,6 +41,26 @@
       "country": "EE",
       "cdn": null,
       "rebuilt": "vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&encryption=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=aa4de5t.se-p1.hopnode.icu&sid=227f99523234d6c5#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%8C%90-2"
+    },
+    {
+      "type": "vless",
+      "address": "79.182.72.77",
+      "port": "443",
+      "id": "63752397-93b6-4508-960e-d02af372e220",
+      "name": "@filembad",
+      "network": "tcp",
+      "sni": "4d4f0et.ee5.tidalnest.shop",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.77:443?encryption=none&security=reality&sni=4d4f0et.ee5.tidalnest.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&type=tcp#vless-tcp-reality-firefox-EE%F0%9F%8C%90-3",
+      "ip": "79.182.72.77",
+      "country": "EE",
+      "cdn": null,
+      "rebuilt": "vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.77:443?encryption=none&security=reality&sni=4d4f0et.ee5.tidalnest.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&type=tcp#vless-tcp-reality-firefox-EE%F0%9F%8C%90-3"
     }
   ]
 }

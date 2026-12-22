@@ -1,47 +1,7 @@
 {
-  "updated": "2026-12-21T17:29:08.997395",
-  "count": 3,
+  "updated": "2026-12-22T05:10:49.407615",
+  "count": 2,
   "configs": [
-    {
-      "type": "vless",
-      "address": "72.56.53.26",
-      "port": "443",
-      "id": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
-      "name": "YFZ 809 @Outline_Vpn",
-      "network": "tcp",
-      "sni": "status74.killershop.shop",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@72.56.53.26:443?security=reality&encryption=none&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=status74.killershop.shop&sid=1b2a3f#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-1",
-      "ip": "72.56.53.26",
-      "country": "LV",
-      "cdn": null,
-      "rebuilt": "vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@72.56.53.26:443?security=reality&encryption=none&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=status74.killershop.shop&sid=1b2a3f#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-1"
-    },
-    {
-      "type": "vless",
-      "address": "31.76.104.236",
-      "port": "11443",
-      "id": "9c93a379-81da-40ca-9dc8-05a9f7e63ef0",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "104.165.205.11",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "firefox",
-      "original": "vless://9c93a379-81da-40ca-9dc8-05a9f7e63ef0@31.76.104.236:11443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=104.165.205.11&pbk=t4nUImI52AuYuVYx0Wv-VHxX--IA9ROdnS2GRURKTXE&sid=670701520d072fba&fp=firefox#vless-xtls-rprx-vision-tcp-reality-firefox-LV%F0%9F%8C%90-2",
-      "ip": "31.76.104.236",
-      "country": "LV",
-      "cdn": null,
-      "rebuilt": "vless://9c93a379-81da-40ca-9dc8-05a9f7e63ef0@31.76.104.236:11443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=104.165.205.11&pbk=t4nUImI52AuYuVYx0Wv-VHxX--IA9ROdnS2GRURKTXE&sid=670701520d072fba&fp=firefox#vless-xtls-rprx-vision-tcp-reality-firefox-LV%F0%9F%8C%90-2"
-    },
     {
       "type": "vless",
       "address": "195.135.252.28",
@@ -56,11 +16,31 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-3",
+      "original": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-1",
       "ip": "195.135.252.28",
       "country": "LV",
       "cdn": null,
-      "rebuilt": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-3"
+      "rebuilt": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-1"
+    },
+    {
+      "type": "vless",
+      "address": "72.56.53.26",
+      "port": "443",
+      "id": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
+      "name": "YFZ 809 @Outline_Vpn",
+      "network": "tcp",
+      "sni": "status74.killershop.shop",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@72.56.53.26:443?security=reality&encryption=none&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=status74.killershop.shop&sid=1b2a3f#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-2",
+      "ip": "72.56.53.26",
+      "country": "LV",
+      "cdn": null,
+      "rebuilt": "vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@72.56.53.26:443?security=reality&encryption=none&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=status74.killershop.shop&sid=1b2a3f#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-2"
     }
   ]
 }
