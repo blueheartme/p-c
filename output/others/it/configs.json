@@ -1,35 +1,7 @@
 {
-  "updated": "2026-12-23T04:28:17.549579",
-  "count": 4,
+  "updated": "2026-12-23T15:26:28.534706",
+  "count": 3,
   "configs": [
-    {
-      "type": "ss",
-      "address": "57.131.21.102",
-      "port": "8080",
-      "method": "chacha20-ietf-poly1305",
-      "password": "8e4c3isovw8pjng4",
-      "name": "@filembad",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#%40filembad",
-      "ip": "57.131.21.102",
-      "country": "IT",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#%40filembad"
-    },
-    {
-      "type": "vmess",
-      "address": "185.164.175.151",
-      "port": "11371",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "@filembad",
-      "network": "tcp",
-      "host": "",
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJhZGQiOiIxODUuMTY0LjE3NS4xNTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IklUIPCfh67wn4e5IHwgQFJheWRpa2FseCB8IDMzNTQ0OSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtSVTwn4yQLTIiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-      "ip": "185.164.175.151",
-      "country": "IT",
-      "cdn": null,
-      "rebuilt": "vmess://eyJhZGQiOiIxODUuMTY0LjE3NS4xNTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IklUIPCfh67wn4e5IHwgQFJheWRpa2FseCB8IDMzNTQ0OSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtSVTwn4yQLTIiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
-    },
     {
       "type": "ss",
       "address": "185.164.175.81",
@@ -42,6 +14,19 @@
       "country": "IT",
       "cdn": null,
       "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#YFZ%20803%20%40Outline_Vpn"
+    },
+    {
+      "type": "ss",
+      "address": "57.131.21.102",
+      "port": "8080",
+      "method": "chacha20-ietf-poly1305",
+      "password": "8e4c3isovw8pjng4",
+      "name": "@filembad",
+      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#%40filembad",
+      "ip": "57.131.21.102",
+      "country": "IT",
+      "cdn": null,
+      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#%40filembad"
     },
     {
       "type": "vless",
@@ -57,11 +42,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "firefox",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-it4516.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-firefox-IT%F0%9F%8C%90-4",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-it4516.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-firefox-IT%F0%9F%8C%90-3",
       "ip": "185.164.175.52",
       "country": "IT",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-it4516.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-firefox-IT%F0%9F%8C%90-4"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-it4516.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-firefox-IT%F0%9F%8C%90-3"
     }
   ]
 }
