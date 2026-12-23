@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T15:26:28.563190",
-  "count": 1,
+  "updated": "2026-12-23T21:00:25.412024",
+  "count": 2,
   "configs": [
     {
       "type": "vmess",
@@ -16,6 +16,19 @@
       "country": "AT",
       "cdn": null,
       "rebuilt": "vmess://eyJhZGQiOiI4Mi4xMTAuNjAuODkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtQVTwn4em8J+HuS0xIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
+    },
+    {
+      "type": "ss",
+      "address": "152.53.1.57",
+      "port": "8388",
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx",
+      "name": "@filembad",
+      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#%40filembad",
+      "ip": "152.53.1.57",
+      "country": "AT",
+      "cdn": null,
+      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#%40filembad"
     }
   ]
 }
