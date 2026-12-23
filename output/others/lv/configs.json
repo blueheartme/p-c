@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-22T21:12:51.438788",
+  "updated": "2026-12-23T04:28:17.576146",
   "count": 3,
   "configs": [
     {
       "type": "vless",
-      "address": "31.76.104.177",
-      "port": "11443",
-      "id": "be9c4d17-8af3-4d48-aedf-c939158d1691",
+      "address": "31.76.104.239",
+      "port": "24443",
+      "id": "64b73520-b1f0-482d-8abd-3e3e4f030f98",
       "name": "@filembad",
       "network": "tcp",
-      "sni": "104.165.205.16",
-      "host": "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI",
+      "sni": "cdn.onecloudstream.com",
+      "host": "",
       "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "none",
-      "headerType": "none",
+      "headerType": "",
       "fingerprint": "firefox",
-      "original": "vless://be9c4d17-8af3-4d48-aedf-c939158d1691@31.76.104.177:11443?security=reality&encryption=none&pbk=LO0uXoSfKt_Aac1id60D9IvEx7g4oCSj714qUSyvj0I&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=104.165.205.16&sid=1191b77700247bd1#vless-xtls-rprx-vision-tcp-reality-firefox-LV%F0%9F%8C%90-1",
-      "ip": "31.76.104.177",
+      "original": "vless://64b73520-b1f0-482d-8abd-3e3e4f030f98@31.76.104.239:24443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn.onecloudstream.com&pbk=mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU&sid=630ef6ed156efe69&fp=firefox#vless-xtls-rprx-vision-tcp-reality-firefox-LV%F0%9F%8C%90-1",
+      "ip": "31.76.104.239",
       "country": "LV",
       "cdn": null,
-      "rebuilt": "vless://be9c4d17-8af3-4d48-aedf-c939158d1691@31.76.104.177:11443?security=reality&encryption=none&pbk=LO0uXoSfKt_Aac1id60D9IvEx7g4oCSj714qUSyvj0I&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=104.165.205.16&sid=1191b77700247bd1#vless-xtls-rprx-vision-tcp-reality-firefox-LV%F0%9F%8C%90-1"
+      "rebuilt": "vless://64b73520-b1f0-482d-8abd-3e3e4f030f98@31.76.104.239:24443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn.onecloudstream.com&pbk=mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU&sid=630ef6ed156efe69&fp=firefox#vless-xtls-rprx-vision-tcp-reality-firefox-LV%F0%9F%8C%90-1"
     },
     {
       "type": "vless",
