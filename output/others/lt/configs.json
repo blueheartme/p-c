@@ -1,20 +1,7 @@
 {
-  "updated": "2026-12-25T04:14:46.709790",
-  "count": 3,
+  "updated": "2026-12-25T15:25:06.030518",
+  "count": 1,
   "configs": [
-    {
-      "type": "ss",
-      "address": "85.208.108.60",
-      "port": "6679",
-      "method": "aes-256-gcm",
-      "password": "TEzjfAYq2IjtuoS",
-      "name": "@filembad",
-      "original": "ss://YWVzLTI1Ni1nY206VEV6amZBWXEySWp0dW9T@85.208.108.60:6679#%40filembad",
-      "ip": "85.208.108.60",
-      "country": "LT",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206VEV6amZBWXEySWp0dW9T@85.208.108.60:6679#%40filembad"
-    },
     {
       "type": "vless",
       "address": "84.32.209.118",
@@ -29,31 +16,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "",
-      "original": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%8C%90-2",
+      "original": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%8C%90-1",
       "ip": "84.32.209.118",
       "country": "LT",
       "cdn": null,
-      "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%8C%90-2"
-    },
-    {
-      "type": "vless",
-      "address": "93.115.24.245",
-      "port": "443",
-      "id": "de84ebc1-b565-4036-8bdd-5e6e3612a516",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "lt.caminoso.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "firefox",
-      "original": "vless://de84ebc1-b565-4036-8bdd-5e6e3612a516@93.115.24.245:443?security=reality&encryption=none&pbk=jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lt.caminoso.com#vless-xtls-rprx-vision-tcp-reality-firefox-LT%F0%9F%8C%90-3",
-      "ip": "93.115.24.245",
-      "country": "LT",
-      "cdn": null,
-      "rebuilt": "vless://de84ebc1-b565-4036-8bdd-5e6e3612a516@93.115.24.245:443?security=reality&encryption=none&pbk=jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lt.caminoso.com#vless-xtls-rprx-vision-tcp-reality-firefox-LT%F0%9F%8C%90-3"
+      "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%8C%90-1"
     }
   ]
 }
