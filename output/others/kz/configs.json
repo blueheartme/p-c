@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-24T20:58:53.189090",
+  "updated": "2026-12-26T14:37:42.136005",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "5.180.52.135",
+      "address": "2.27.130.64",
       "port": "443",
-      "id": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
+      "id": "2a33b816-991a-4a10-8dd4-d570758dc484",
       "name": "@filembad",
       "network": "tcp",
-      "sni": "kz1.yndx-game.com",
+      "sni": "kz.pink-service.ru",
       "host": "",
-      "security": "tls",
+      "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "none",
-      "headerType": "",
+      "headerType": "none",
       "fingerprint": "firefox",
-      "original": "vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&alpn=h2%2Chttp%2F1.1&fp=firefox#vless-xtls-rprx-vision-tcp-tls-firefox-KZ%F0%9F%8C%90-1",
-      "ip": "5.180.52.135",
+      "original": "vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?security=reality&encryption=none&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=kz.pink-service.ru&sid=86b80f1e713a33ad#vless-xtls-rprx-vision-tcp-reality-firefox-KZ%F0%9F%8C%90-1",
+      "ip": "2.27.130.64",
       "country": "KZ",
       "cdn": null,
-      "rebuilt": "vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&alpn=h2%2Chttp%2F1.1&fp=firefox#vless-xtls-rprx-vision-tcp-tls-firefox-KZ%F0%9F%8C%90-1"
+      "rebuilt": "vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?security=reality&encryption=none&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=kz.pink-service.ru&sid=86b80f1e713a33ad#vless-xtls-rprx-vision-tcp-reality-firefox-KZ%F0%9F%8C%90-1"
     }
   ]
 }

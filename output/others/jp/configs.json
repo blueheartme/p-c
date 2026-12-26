@@ -1,26 +1,21 @@
 {
-  "updated": "2026-12-26T04:12:56.128970",
+  "updated": "2026-12-26T14:37:42.080276",
   "count": 4,
   "configs": [
     {
-      "type": "vless",
-      "address": "15.168.173.144",
-      "port": "443",
-      "id": "e0306a33-9971-4b75-a5e0-a176a5a48a2e",
-      "name": "Japan+AWS",
-      "network": "tcp",
-      "sni": "swdist.apple.com",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "ios",
-      "original": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-1",
-      "ip": "15.168.173.144",
+      "type": "vmess",
+      "address": "126.25.69.241",
+      "port": "2082",
+      "id": "3b819471-cb38-41a8-ad11-81325bc16ee3",
+      "name": "50 گیگ 49 ت! تست رایگان😱TICKV2BOT@",
+      "network": "ws",
+      "host": "www.bing.com",
+      "sni": "",
+      "original": "vmess://eyJhZGQiOiIxMjYuMjUuNjkuMjQxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ3d3cuYmluZy5jb20iLCJpZCI6IjNiODE5NDcxLWNiMzgtNDFhOC1hZDExLTgxMzI1YmMxNmVlMyIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii8zYjgxOTQ3MS1jYjM4LTQxYTgtYWQxMS04MTMyNWJjMTZlZTMtdm0iLCJwY3MiOiIiLCJwb3J0IjoiMjA4MiIsInBzIjoidm1lc3MtYXV0by13cy1KUPCfh6/wn4e1LTEiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=",
+      "ip": "126.25.69.241",
       "country": "JP",
       "cdn": null,
-      "rebuilt": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-1"
+      "rebuilt": "vmess://eyJhZGQiOiIxMjYuMjUuNjkuMjQxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ3d3cuYmluZy5jb20iLCJpZCI6IjNiODE5NDcxLWNiMzgtNDFhOC1hZDExLTgxMzI1YmMxNmVlMyIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii8zYjgxOTQ3MS1jYjM4LTQxYTgtYWQxMS04MTMyNWJjMTZlZTMtdm0iLCJwY3MiOiIiLCJwb3J0IjoiMjA4MiIsInBzIjoidm1lc3MtYXV0by13cy1KUPCfh6/wn4e1LTEiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0="
     },
     {
       "type": "trojan",
@@ -52,23 +47,23 @@
     },
     {
       "type": "vless",
-      "address": "82.41.50.104",
-      "port": "20057",
-      "id": "c597ad5d-e376-4681-9d5e-8210cdd0f59e",
-      "name": "@filembad",
+      "address": "15.168.173.144",
+      "port": "443",
+      "id": "e0306a33-9971-4b75-a5e0-a176a5a48a2e",
+      "name": "Japan+AWS",
       "network": "tcp",
-      "sni": "aws.amazon.com",
+      "sni": "swdist.apple.com",
       "host": "",
       "security": "reality",
       "flow": "",
       "encryption": "none",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://c597ad5d-e376-4681-9d5e-8210cdd0f59e@82.41.50.104:20057?encryption=none&fp=&pbk=iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4&security=reality&sid=46e3b75cd192562a&sni=aws.amazon.com&type=tcp#vless-tcp-reality-JP%F0%9F%87%AF%F0%9F%87%B5-4",
-      "ip": "82.41.50.104",
+      "headerType": "none",
+      "fingerprint": "ios",
+      "original": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-4",
+      "ip": "15.168.173.144",
       "country": "JP",
       "cdn": null,
-      "rebuilt": "vless://c597ad5d-e376-4681-9d5e-8210cdd0f59e@82.41.50.104:20057?encryption=none&fp=&pbk=iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4&security=reality&sid=46e3b75cd192562a&sni=aws.amazon.com&type=tcp#vless-tcp-reality-JP%F0%9F%87%AF%F0%9F%87%B5-4"
+      "rebuilt": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-4"
     }
   ]
 }
