@@ -1,20 +1,21 @@
 {
-  "updated": "2026-12-24T04:35:22.959547",
+  "updated": "2026-12-26T19:52:56.949562",
   "count": 1,
   "configs": [
     {
-      "type": "trojan",
-      "address": "tyy129.magiclampcloud.com",
-      "port": "59443",
-      "password": "e1cb7ebf88a4b935a9ccc5378660ecc2",
+      "type": "vmess",
+      "address": "27.42.148.3",
+      "port": "22222",
+      "id": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
       "name": "@filembad",
-      "sni": "tyy129.magiclampcloud.com",
+      "network": "tcp",
       "host": "",
-      "original": "trojan://e1cb7ebf88a4b935a9ccc5378660ecc2@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#trojan-tcp-tls-CN%F0%9F%8C%90-1",
-      "ip": "118.253.167.243",
+      "sni": "",
+      "original": "vmess://eyJhZGQiOiIyNy40Mi4xNDguMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJlYWFlZjc0My01MTg5LTRjY2ItYmJlNC05MTJhMzVjYzU2NjkiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjIyMjIyIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC1DTvCfjJAtMSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+      "ip": "27.42.148.3",
       "country": "CN",
       "cdn": null,
-      "rebuilt": "trojan://e1cb7ebf88a4b935a9ccc5378660ecc2@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#trojan-tcp-tls-CN%F0%9F%8C%90-1"
+      "rebuilt": "vmess://eyJhZGQiOiIyNy40Mi4xNDguMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJlYWFlZjc0My01MTg5LTRjY2ItYmJlNC05MTJhMzVjYzU2NjkiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjIyMjIyIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC1DTvCfjJAtMSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
     }
   ]
 }

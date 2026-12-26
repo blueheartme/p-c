@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-22T21:12:51.453691",
+  "updated": "2026-12-26T19:52:56.950917",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "46.28.71.247",
+      "address": "212.227.41.13",
       "port": "443",
-      "id": "12c53e32-e589-47d6-b857-e4132294f767",
-      "name": "🇪🇸Spain+->+🇪🇸Spain+⚡@DeamNet_Proxy",
-      "network": "raw",
-      "sni": "www.cloudflare.com",
+      "id": "7f1c5457-4639-4ceb-b916-1f4cffd159f3",
+      "name": "@proxy_kafee جاوید شاه 👑 8",
+      "network": "tcp",
+      "sni": "www.ubuntu.com",
       "host": "",
       "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&sni=www.cloudflare.com&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&sid=0dfc23fe80778c00&headertype=none#vless-xtls-rprx-vision-raw-reality-ES%F0%9F%8C%90-1",
-      "ip": "46.28.71.247",
+      "original": "vless://7f1c5457-4639-4ceb-b916-1f4cffd159f3@212.227.41.13:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=M1P_xcgrfDGecGiZQ8yOGP4frXbsifIEC2jsqLP4eSc&security=reality&sid=a9e2c0f421a8e8b0&sni=www.ubuntu.com&type=tcp#vless-xtls-rprx-vision-tcp-reality-ES%F0%9F%8C%90-1",
+      "ip": "212.227.41.13",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&sni=www.cloudflare.com&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&sid=0dfc23fe80778c00&headertype=none#vless-xtls-rprx-vision-raw-reality-ES%F0%9F%8C%90-1"
+      "rebuilt": "vless://7f1c5457-4639-4ceb-b916-1f4cffd159f3@212.227.41.13:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=M1P_xcgrfDGecGiZQ8yOGP4frXbsifIEC2jsqLP4eSc&security=reality&sid=a9e2c0f421a8e8b0&sni=www.ubuntu.com&type=tcp#vless-xtls-rprx-vision-tcp-reality-ES%F0%9F%8C%90-1"
     }
   ]
 }
