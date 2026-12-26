@@ -1,42 +1,7 @@
 {
-  "updated": "2026-12-25T21:02:43.491221",
-  "count": 6,
+  "updated": "2026-12-26T04:12:56.123861",
+  "count": 5,
   "configs": [
-    {
-      "type": "vmess",
-      "address": "168.222.66.17",
-      "port": "1270",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "YFZ 836 @Outline_Vpn",
-      "network": "tcp",
-      "host": "",
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVRS8J+HufCfh7ctMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
-      "ip": "168.222.66.17",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVRS8J+HufCfh7ctMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
-    },
-    {
-      "type": "vless",
-      "address": "areal5.greewebservices.ir",
-      "port": "5455",
-      "id": "7c4e57be-ff6f-4ef7-ba17-f839351d9af9",
-      "name": "🔰 @prrofile_purple (تلگرام)",
-      "network": "tcp",
-      "sni": "amp-api-edge.apps.apple.com",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "edge",
-      "original": "vless://7c4e57be-ff6f-4ef7-ba17-f839351d9af9@areal5.greewebservices.ir:5455?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=edge&type=tcp&sni=amp-api-edge.apps.apple.com&sid=e3085d4fc679ba12#vless-tcp-reality-edge-TR%F0%9F%87%B9%F0%9F%87%B7-2",
-      "ip": "217.11.164.169",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "vless://7c4e57be-ff6f-4ef7-ba17-f839351d9af9@areal5.greewebservices.ir:5455?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=edge&type=tcp&sni=amp-api-edge.apps.apple.com&sid=e3085d4fc679ba12#vless-tcp-reality-edge-TR%F0%9F%87%B9%F0%9F%87%B7-2"
-    },
     {
       "type": "vless",
       "address": "tr.zweshop.ir",
@@ -51,31 +16,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-3",
+      "original": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-1",
       "ip": "62.133.63.185",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-3"
-    },
-    {
-      "type": "vless",
-      "address": "153.52.92.229",
-      "port": "36574",
-      "id": "9aa0bb8a-f24d-4643-b503-eaf08723ac79",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "play.google.com",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "firefox",
-      "original": "vless://9aa0bb8a-f24d-4643-b503-eaf08723ac79@153.52.92.229:36574?security=reality&encryption=none&pbk=-oAT0auURwFSR3EpeBGxX45B1LpMiwjncFzPxzymVj0&headerType=none&fp=firefox&type=tcp&sni=play.google.com&sid=ee67d8#vless-tcp-reality-firefox-TR%F0%9F%87%B9%F0%9F%87%B7-4",
-      "ip": "153.52.92.229",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "vless://9aa0bb8a-f24d-4643-b503-eaf08723ac79@153.52.92.229:36574?security=reality&encryption=none&pbk=-oAT0auURwFSR3EpeBGxX45B1LpMiwjncFzPxzymVj0&headerType=none&fp=firefox&type=tcp&sni=play.google.com&sid=ee67d8#vless-tcp-reality-firefox-TR%F0%9F%87%B9%F0%9F%87%B7-4"
+      "rebuilt": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-1"
     },
     {
       "type": "vless",
@@ -91,11 +36,26 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-5",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-2",
       "ip": "168.222.66.16",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-5"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-2"
+    },
+    {
+      "type": "vmess",
+      "address": "168.222.66.17",
+      "port": "1270",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "YFZ 836 @Outline_Vpn",
+      "network": "tcp",
+      "host": "",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVRS8J+HufCfh7ctMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "ip": "168.222.66.17",
+      "country": "TR",
+      "cdn": null,
+      "rebuilt": "vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVRS8J+HufCfh7ctMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
     },
     {
       "type": "vmess",
@@ -106,11 +66,31 @@
       "network": "tcp",
       "host": "",
       "sni": "",
-      "original": "vmess://eyJhZGQiOiIxNTUuMTAzLjcwLjE5NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI4MjY0OGI1Yi1iMDFmLTRiZWUtYjlkZC0yNjAxNDRmZTZiZTQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjI2Nzc5IiwicHMiOiJ2bWVzcy1hdXRvLXRjcC1UUvCfh7nwn4e3LTYiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+      "original": "vmess://eyJhZGQiOiIxNTUuMTAzLjcwLjE5NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI4MjY0OGI1Yi1iMDFmLTRiZWUtYjlkZC0yNjAxNDRmZTZiZTQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjI2Nzc5IiwicHMiOiJ2bWVzcy1hdXRvLXRjcC1UUvCfh7nwn4e3LTQiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
       "ip": "155.103.70.195",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vmess://eyJhZGQiOiIxNTUuMTAzLjcwLjE5NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI4MjY0OGI1Yi1iMDFmLTRiZWUtYjlkZC0yNjAxNDRmZTZiZTQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjI2Nzc5IiwicHMiOiJ2bWVzcy1hdXRvLXRjcC1UUvCfh7nwn4e3LTYiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
+      "rebuilt": "vmess://eyJhZGQiOiIxNTUuMTAzLjcwLjE5NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI4MjY0OGI1Yi1iMDFmLTRiZWUtYjlkZC0yNjAxNDRmZTZiZTQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjI2Nzc5IiwicHMiOiJ2bWVzcy1hdXRvLXRjcC1UUvCfh7nwn4e3LTQiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
+    },
+    {
+      "type": "vless",
+      "address": "areal5.greewebservices.ir",
+      "port": "5455",
+      "id": "7c4e57be-ff6f-4ef7-ba17-f839351d9af9",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "network": "tcp",
+      "sni": "amp-api-edge.apps.apple.com",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "edge",
+      "original": "vless://7c4e57be-ff6f-4ef7-ba17-f839351d9af9@areal5.greewebservices.ir:5455?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=edge&type=tcp&sni=amp-api-edge.apps.apple.com&sid=e3085d4fc679ba12#vless-tcp-reality-edge-TR%F0%9F%87%B9%F0%9F%87%B7-5",
+      "ip": "217.11.164.169",
+      "country": "TR",
+      "cdn": null,
+      "rebuilt": "vless://7c4e57be-ff6f-4ef7-ba17-f839351d9af9@areal5.greewebservices.ir:5455?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=edge&type=tcp&sni=amp-api-edge.apps.apple.com&sid=e3085d4fc679ba12#vless-tcp-reality-edge-TR%F0%9F%87%B9%F0%9F%87%B7-5"
     }
   ]
 }
