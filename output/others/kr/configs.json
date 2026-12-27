@@ -1,20 +1,26 @@
 {
-  "updated": "2026-12-23T21:00:25.377440",
+  "updated": "2026-12-27T20:18:30.220374",
   "count": 1,
   "configs": [
     {
-      "type": "trojan",
-      "address": "146.56.189.146",
+      "type": "vless",
+      "address": "8.220.198.29",
       "port": "443",
-      "password": "f2117e99-9b6e-47fd-b0a9-634a0b15b998",
+      "id": "91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7",
       "name": "@filembad",
-      "sni": "",
+      "network": "tcp",
+      "sni": "www.cloudflare.com",
       "host": "",
-      "original": "trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@146.56.189.146:443?security=tls#trojan-tcp-tls-KR%F0%9F%87%B0%F0%9F%87%B7-1",
-      "ip": "146.56.189.146",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7@8.220.198.29:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4&sid=ad9e6079&sni=www.cloudflare.com&encryption=none&type=tcp#vless-xtls-rprx-vision-tcp-reality-firefox-KR%F0%9F%87%B0%F0%9F%87%B7-1",
+      "ip": "8.220.198.29",
       "country": "KR",
       "cdn": null,
-      "rebuilt": "trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@146.56.189.146:443?security=tls#trojan-tcp-tls-KR%F0%9F%87%B0%F0%9F%87%B7-1"
+      "rebuilt": "vless://91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7@8.220.198.29:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4&sid=ad9e6079&sni=www.cloudflare.com&encryption=none&type=tcp#vless-xtls-rprx-vision-tcp-reality-firefox-KR%F0%9F%87%B0%F0%9F%87%B7-1"
     }
   ]
 }

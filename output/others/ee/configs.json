@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-27T03:54:17.490826",
-  "count": 1,
+  "updated": "2026-12-27T20:18:30.213097",
+  "count": 2,
   "configs": [
+    {
+      "type": "vless",
+      "address": "ee2ers.nn-name.com",
+      "port": "443",
+      "id": "28a90395-7cef-4a70-aaba-e9e9d9b1a73b",
+      "name": "@filembad",
+      "network": "xhttp",
+      "sni": "ee2ers.nn-name.com",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://28a90395-7cef-4a70-aaba-e9e9d9b1a73b@ee2ers.nn-name.com:443?encryption=none&type=xhttp&security=reality&sni=ee2ers.nn-name.com&pbk=viHjJekVBZq-P0_w4g4NgC_Ck7rRN5w_Zmp2OKUk_GQ&sid=f563475dd0fa4129&fp=firefox&path=/assets/a1d136536ec2/&mode=stream-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A1%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A0%2C%22hMaxReusableSecs%22%3A0%7D%2C%22xPaddingKey%22%3A%22_v%22%2C%22noGRPCHeader%22%3Atrue%2C%22xPaddingBytes%22%3A%22168-885%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22query%22%7D#vless-xhttp-reality-firefox-EE%F0%9F%8C%90-1",
+      "ip": "185.53.90.156",
+      "country": "EE",
+      "cdn": null,
+      "rebuilt": "vless://28a90395-7cef-4a70-aaba-e9e9d9b1a73b@ee2ers.nn-name.com:443?encryption=none&type=xhttp&security=reality&sni=ee2ers.nn-name.com&pbk=viHjJekVBZq-P0_w4g4NgC_Ck7rRN5w_Zmp2OKUk_GQ&sid=f563475dd0fa4129&fp=firefox&path=/assets/a1d136536ec2/&mode=stream-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A1%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A0%2C%22hMaxReusableSecs%22%3A0%7D%2C%22xPaddingKey%22%3A%22_v%22%2C%22noGRPCHeader%22%3Atrue%2C%22xPaddingBytes%22%3A%22168-885%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22query%22%7D#vless-xhttp-reality-firefox-EE%F0%9F%8C%90-1"
+    },
     {
       "type": "vless",
       "address": "89.125.13.161",
@@ -16,11 +36,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "firefox",
-      "original": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#vless-xhttp-reality-firefox-EE%F0%9F%8C%90-1",
+      "original": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#vless-xhttp-reality-firefox-EE%F0%9F%8C%90-2",
       "ip": "89.125.13.161",
       "country": "EE",
       "cdn": null,
-      "rebuilt": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#vless-xhttp-reality-firefox-EE%F0%9F%8C%90-1"
+      "rebuilt": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#vless-xhttp-reality-firefox-EE%F0%9F%8C%90-2"
     }
   ]
 }
