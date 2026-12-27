@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T19:52:56.929585",
-  "count": 3,
+  "updated": "2026-12-27T03:54:17.474054",
+  "count": 2,
   "configs": [
     {
       "type": "vless",
@@ -41,26 +41,6 @@
       "country": "LV",
       "cdn": null,
       "rebuilt": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-2"
-    },
-    {
-      "type": "vless",
-      "address": "195.123.208.230",
-      "port": "443",
-      "id": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
-      "name": "@proxy_kafee جاوید شاه 👑 10",
-      "network": "tcp",
-      "sni": "www.ubuntu.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://703403ba-a2e8-48b4-9bb2-1afaa39694a6@195.123.208.230:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM&security=reality&sid=0487227ce0c90d69&sni=www.ubuntu.com&type=tcp#vless-xtls-rprx-vision-tcp-reality-LV%F0%9F%8C%90-3",
-      "ip": "195.123.208.230",
-      "country": "LV",
-      "cdn": null,
-      "rebuilt": "vless://703403ba-a2e8-48b4-9bb2-1afaa39694a6@195.123.208.230:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM&security=reality&sid=0487227ce0c90d69&sni=www.ubuntu.com&type=tcp#vless-xtls-rprx-vision-tcp-reality-LV%F0%9F%8C%90-3"
     }
   ]
 }

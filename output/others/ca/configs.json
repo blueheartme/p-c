@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-26T19:52:56.938017",
-  "count": 3,
+  "updated": "2026-12-27T03:54:17.489448",
+  "count": 4,
   "configs": [
     {
       "type": "vless",
-      "address": "aws48-a255.ir-learn.com",
+      "address": "aws12-4383.ir-learn.com",
       "port": "443",
-      "id": "96ef3729-5154-4be4-a050-92e7f1d7088e",
-      "name": "🇨🇵@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
+      "id": "117a1ac9-67ed-4857-afe0-b71e36df2e1c",
+      "name": "🇬🇧@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
       "network": "ws",
-      "sni": "aws48-a255.ir-learn.com",
-      "host": "",
+      "sni": "aws12-4383.ir-learn.com",
+      "host": "aws12-4383.ir-learn.com",
       "security": "tls",
       "flow": "",
       "encryption": "none",
       "headerType": "",
       "fingerprint": "chrome",
-      "original": "vless://96ef3729-5154-4be4-a050-92e7f1d7088e@aws48-a255.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dr8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws48-a255.ir-learn.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-1",
-      "ip": "16.54.198.13",
+      "original": "vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dsw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&security=tls&alpn=http%2F1.1&encryption=none&host=aws12-4383.ir-learn.com&fp=chrome&type=ws&sni=aws12-4383.ir-learn.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-1",
+      "ip": "16.52.223.57",
       "country": "CA",
       "cdn": null,
-      "rebuilt": "vless://96ef3729-5154-4be4-a050-92e7f1d7088e@aws48-a255.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dr8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws48-a255.ir-learn.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-1"
+      "rebuilt": "vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dsw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&security=tls&alpn=http%2F1.1&encryption=none&host=aws12-4383.ir-learn.com&fp=chrome&type=ws&sni=aws12-4383.ir-learn.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-1"
     },
     {
       "type": "vless",
@@ -44,23 +44,38 @@
     },
     {
       "type": "vless",
-      "address": "aws12-4383.ir-learn.com",
+      "address": "aws48-a255.ir-learn.com",
       "port": "443",
-      "id": "117a1ac9-67ed-4857-afe0-b71e36df2e1c",
-      "name": "🇬🇧@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
+      "id": "96ef3729-5154-4be4-a050-92e7f1d7088e",
+      "name": "🇨🇵@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
       "network": "ws",
-      "sni": "aws12-4383.ir-learn.com",
-      "host": "aws12-4383.ir-learn.com",
+      "sni": "aws48-a255.ir-learn.com",
+      "host": "",
       "security": "tls",
       "flow": "",
       "encryption": "none",
       "headerType": "",
       "fingerprint": "chrome",
-      "original": "vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dsw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&security=tls&alpn=http%2F1.1&encryption=none&host=aws12-4383.ir-learn.com&fp=chrome&type=ws&sni=aws12-4383.ir-learn.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-3",
-      "ip": "16.52.223.57",
+      "original": "vless://96ef3729-5154-4be4-a050-92e7f1d7088e@aws48-a255.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dr8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws48-a255.ir-learn.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-3",
+      "ip": "16.54.198.13",
       "country": "CA",
       "cdn": null,
-      "rebuilt": "vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dsw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&security=tls&alpn=http%2F1.1&encryption=none&host=aws12-4383.ir-learn.com&fp=chrome&type=ws&sni=aws12-4383.ir-learn.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-3"
+      "rebuilt": "vless://96ef3729-5154-4be4-a050-92e7f1d7088e@aws48-a255.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dr8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws48-a255.ir-learn.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-3"
+    },
+    {
+      "type": "vmess",
+      "address": "23.162.200.198",
+      "port": "18000",
+      "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "name": "@filembad",
+      "network": "tcp",
+      "host": "avgobeat.org",
+      "sni": "avgobeat.org",
+      "original": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by10Y3AtQ0Hwn4eo8J+Hpi00IiwiYWRkIjoiMjMuMTYyLjIwMC4xOTgiLCJwb3J0IjoiMTgwMDAiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiYXZnb2JlYXQub3JnIiwicGF0aCI6IiIsInRscyI6IiIsInNuaSI6ImF2Z29iZWF0Lm9yZyIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiIiwicGNzIjoiIiwidmNuIjoiIiwiZWNoIjoiIiwicHF2IjoiIn0=",
+      "ip": "23.162.200.198",
+      "country": "CA",
+      "cdn": null,
+      "rebuilt": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by10Y3AtQ0Hwn4eo8J+Hpi00IiwiYWRkIjoiMjMuMTYyLjIwMC4xOTgiLCJwb3J0IjoiMTgwMDAiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiYXZnb2JlYXQub3JnIiwicGF0aCI6IiIsInRscyI6IiIsInNuaSI6ImF2Z29iZWF0Lm9yZyIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiIiwicGNzIjoiIiwidmNuIjoiIiwiZWNoIjoiIiwicHF2IjoiIn0="
     }
   ]
 }
