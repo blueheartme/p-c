@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T20:18:30.219381",
-  "count": 2,
+  "updated": "2026-12-28T04:20:04.960855",
+  "count": 3,
   "configs": [
     {
       "type": "vless",
@@ -21,6 +21,26 @@
       "country": "LV",
       "cdn": null,
       "rebuilt": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-1"
+    },
+    {
+      "type": "vless",
+      "address": "187.52.41.236",
+      "port": "8443",
+      "id": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+      "name": "@filembad",
+      "network": "",
+      "sni": "187.52.41.236",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@187.52.41.236:8443?flow=xtls-rprx-vision&security=reality&sni=187.52.41.236&fp=firefox&pbk=y7hllauNd5lt5j1z0tgMDMC8zewvaRJ-O8d2ZlXKi0w&sid=28365f84b6d34939#vless-xtls-rprx-vision-tcp-reality-firefox-LV%F0%9F%8C%90-2",
+      "ip": "187.52.41.236",
+      "country": "LV",
+      "cdn": null,
+      "rebuilt": "vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@187.52.41.236:8443?flow=xtls-rprx-vision&security=reality&sni=187.52.41.236&fp=firefox&pbk=y7hllauNd5lt5j1z0tgMDMC8zewvaRJ-O8d2ZlXKi0w&sid=28365f84b6d34939#vless-xtls-rprx-vision-tcp-reality-firefox-LV%F0%9F%8C%90-2"
     },
     {
       "type": "ss",

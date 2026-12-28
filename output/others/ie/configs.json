@@ -1,20 +1,7 @@
 {
-  "updated": "2026-12-27T20:18:30.214055",
-  "count": 15,
+  "updated": "2026-12-28T04:20:04.959577",
+  "count": 13,
   "configs": [
-    {
-      "type": "ss",
-      "address": "108.130.116.227",
-      "port": "443",
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw=",
-      "name": "🔰 @prrofile_purple (تلگرام)",
-      "original": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6SlQySS9laFlUalNkeXV5NkZDWWVvR1N0WUNMbTlucFRRaGdUWm5wT3FSdz0@108.130.116.227:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "ip": "108.130.116.227",
-      "country": "IE",
-      "cdn": null,
-      "rebuilt": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6SlQySS9laFlUalNkeXV5NkZDWWVvR1N0WUNMbTlucFRRaGdUWm5wT3FSdz0@108.130.116.227:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29"
-    },
     {
       "type": "vless",
       "address": "aws32-6220.ir-learn.com",
@@ -29,38 +16,18 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "chrome",
-      "original": "vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws32-6220.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-2",
+      "original": "vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws32-6220.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-1",
       "ip": "40.180.36.153",
       "country": "IE",
       "cdn": null,
-      "rebuilt": "vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws32-6220.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-2"
-    },
-    {
-      "type": "vless",
-      "address": "52.210.159.34",
-      "port": "443",
-      "id": "9dd9257b-60a9-4f6d-82e8-a24674aa1f86",
-      "name": "@proxy_kafee جاوید شاه 👑 9",
-      "network": "ws",
-      "sni": "aws77-6ead.ir-learn.com",
-      "host": "",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://9dd9257b-60a9-4f6d-82e8-a24674aa1f86@52.210.159.34:443?encryption=none&security=tls&sni=aws77-6ead.ir-learn.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Ds6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg#vless-ws-tls-chrome-IE%F0%9F%8C%90-3",
-      "ip": "52.210.159.34",
-      "country": "IE",
-      "cdn": null,
-      "rebuilt": "vless://9dd9257b-60a9-4f6d-82e8-a24674aa1f86@52.210.159.34:443?encryption=none&security=tls&sni=aws77-6ead.ir-learn.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Ds6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg#vless-ws-tls-chrome-IE%F0%9F%8C%90-3"
+      "rebuilt": "vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws32-6220.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-1"
     },
     {
       "type": "vless",
       "address": "aws14-9484.ir-learn.com",
       "port": "443",
       "id": "50a6b5fc-c9f5-47f3-a419-d5f130afc5d9",
-      "name": "YFZ 1007 @Outline_Vpn",
+      "name": "🇬🇸@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
       "network": "ws",
       "sni": "aws14-9484.ir-learn.com",
       "host": "",
@@ -69,11 +36,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "chrome",
-      "original": "vless://50a6b5fc-c9f5-47f3-a419-d5f130afc5d9@aws14-9484.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dy9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws14-9484.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-4",
+      "original": "vless://50a6b5fc-c9f5-47f3-a419-d5f130afc5d9@aws14-9484.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dy9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws14-9484.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-2",
       "ip": "3.248.159.87",
       "country": "IE",
       "cdn": null,
-      "rebuilt": "vless://50a6b5fc-c9f5-47f3-a419-d5f130afc5d9@aws14-9484.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dy9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws14-9484.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-4"
+      "rebuilt": "vless://50a6b5fc-c9f5-47f3-a419-d5f130afc5d9@aws14-9484.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dy9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws14-9484.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-2"
     },
     {
       "type": "vless",
@@ -89,11 +56,31 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "chrome",
-      "original": "vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3D5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws95-03d6.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-5",
+      "original": "vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3D5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws95-03d6.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-3",
       "ip": "63.33.112.153",
       "country": "IE",
       "cdn": null,
-      "rebuilt": "vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3D5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws95-03d6.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-5"
+      "rebuilt": "vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3D5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws95-03d6.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-3"
+    },
+    {
+      "type": "vless",
+      "address": "52.210.159.34",
+      "port": "443",
+      "id": "9dd9257b-60a9-4f6d-82e8-a24674aa1f86",
+      "name": "YFZ 908 @Outline_Vpn",
+      "network": "ws",
+      "sni": "aws77-6ead.ir-learn.com",
+      "host": "",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://9dd9257b-60a9-4f6d-82e8-a24674aa1f86@52.210.159.34:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Ds6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws77-6ead.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-4",
+      "ip": "52.210.159.34",
+      "country": "IE",
+      "cdn": null,
+      "rebuilt": "vless://9dd9257b-60a9-4f6d-82e8-a24674aa1f86@52.210.159.34:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Ds6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws77-6ead.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-4"
     },
     {
       "type": "ss",
@@ -109,37 +96,17 @@
       "rebuilt": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@176.34.155.68:443#%40ir_IRANy%20%E2%9D%84%EF%B8%8F%2B5"
     },
     {
-      "type": "vless",
-      "address": "34.255.236.200",
-      "port": "443",
-      "id": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
-      "name": "@filembad",
-      "network": "ws",
-      "sni": "aws23-5f99.ir-learn.com",
-      "host": "",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws23-5f99.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-7",
-      "ip": "34.255.236.200",
-      "country": "IE",
-      "cdn": null,
-      "rebuilt": "vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws23-5f99.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-7"
-    },
-    {
       "type": "ss",
-      "address": "3.254.102.136",
+      "address": "108.130.116.227",
       "port": "443",
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
-      "name": "@ir_IRANy ❄️+6",
-      "original": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.254.102.136:443#%40ir_IRANy%20%E2%9D%84%EF%B8%8F%2B6",
-      "ip": "3.254.102.136",
+      "password": "JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw=",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "original": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6SlQySS9laFlUalNkeXV5NkZDWWVvR1N0WUNMbTlucFRRaGdUWm5wT3FSdz0@108.130.116.227:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
+      "ip": "108.130.116.227",
       "country": "IE",
       "cdn": null,
-      "rebuilt": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.254.102.136:443#%40ir_IRANy%20%E2%9D%84%EF%B8%8F%2B6"
+      "rebuilt": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6SlQySS9laFlUalNkeXV5NkZDWWVvR1N0WUNMbTlucFRRaGdUWm5wT3FSdz0@108.130.116.227:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29"
     },
     {
       "type": "ss",
@@ -156,19 +123,6 @@
     },
     {
       "type": "ss",
-      "address": "34.245.145.19",
-      "port": "443",
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "mSWFe+EQZHV6hoiALEeGn/8fA3LWPy/3KbOAgLZYy10=",
-      "name": "🔰 @prrofile_purple (تلگرام)",
-      "original": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bVNXRmUrRVFaSFY2aG9pQUxFZUduLzhmQTNMV1B5LzNLYk9BZ0xaWXkxMD0@34.245.145.19:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "ip": "34.245.145.19",
-      "country": "IE",
-      "cdn": null,
-      "rebuilt": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bVNXRmUrRVFaSFY2aG9pQUxFZUduLzhmQTNMV1B5LzNLYk9BZ0xaWXkxMD0@34.245.145.19:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29"
-    },
-    {
-      "type": "ss",
       "address": "20.238.125.195",
       "port": "443",
       "method": "chacha20-ietf-poly1305",
@@ -181,24 +135,17 @@
       "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRcjNSTEhKTG5nYnBsUFdk@20.238.125.195:443#%40prrofile_purple%20%7C%20%F0%9D%97%99%F0%9D%97%AE%F0%9D%97%A6%F0%9D%97%A7%20%F0%9F%92%9A"
     },
     {
-      "type": "vless",
-      "address": "40.180.36.153",
+      "type": "ss",
+      "address": "34.245.145.19",
       "port": "443",
-      "id": "b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4",
-      "name": "@proxy_kafee جاوید شاه 👑 2",
-      "network": "ws",
-      "sni": "aws32-6220.ir-learn.com",
-      "host": "",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@40.180.36.153:443?encryption=none&security=tls&sni=aws32-6220.ir-learn.com&alpn=http%2F1.1&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol#vless-ws-tls-IE%F0%9F%8C%90-12",
-      "ip": "40.180.36.153",
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "mSWFe+EQZHV6hoiALEeGn/8fA3LWPy/3KbOAgLZYy10=",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "original": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bVNXRmUrRVFaSFY2aG9pQUxFZUduLzhmQTNMV1B5LzNLYk9BZ0xaWXkxMD0@34.245.145.19:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
+      "ip": "34.245.145.19",
       "country": "IE",
       "cdn": null,
-      "rebuilt": "vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@40.180.36.153:443?encryption=none&security=tls&sni=aws32-6220.ir-learn.com&alpn=http%2F1.1&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol#vless-ws-tls-IE%F0%9F%8C%90-12"
+      "rebuilt": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bVNXRmUrRVFaSFY2aG9pQUxFZUduLzhmQTNMV1B5LzNLYk9BZ0xaWXkxMD0@34.245.145.19:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29"
     },
     {
       "type": "ss",
@@ -227,6 +174,19 @@
       "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVS3JBZHVhV29qZndkOHJU@20.166.62.71:443#YFZ%201002%20%40Outline_Vpn"
     },
     {
+      "type": "ss",
+      "address": "3.254.102.136",
+      "port": "443",
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
+      "name": "@ir_IRANy ❄️+6",
+      "original": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.254.102.136:443#%40ir_IRANy%20%E2%9D%84%EF%B8%8F%2B6",
+      "ip": "3.254.102.136",
+      "country": "IE",
+      "cdn": null,
+      "rebuilt": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.254.102.136:443#%40ir_IRANy%20%E2%9D%84%EF%B8%8F%2B6"
+    },
+    {
       "type": "vless",
       "address": "aws23-5f99.ir-learn.com",
       "port": "443",
@@ -240,11 +200,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "chrome",
-      "original": "vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws23-5f99.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-15",
+      "original": "vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws23-5f99.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-13",
       "ip": "34.255.236.200",
       "country": "IE",
       "cdn": null,
-      "rebuilt": "vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws23-5f99.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-15"
+      "rebuilt": "vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws23-5f99.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%8C%90-13"
     }
   ]
 }
