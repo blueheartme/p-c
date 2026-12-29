@@ -1,20 +1,7 @@
 {
-  "updated": "2026-12-28T18:25:34.166600",
+  "updated": "2026-12-29T05:37:10.292599",
   "count": 2,
   "configs": [
-    {
-      "type": "ss",
-      "address": "188.130.154.46.nip.io",
-      "port": "7341",
-      "method": "chacha20-ietf-poly1305",
-      "password": "lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_",
-      "name": "🔰 @prrofile_purple (تلگرام)",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsRE4zLUh2VTUyQVdwalFqMERpMjFQVVFPMkNBNUMyXw@188.130.154.46.nip.io:7341#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "ip": "188.130.154.46",
-      "country": "LV",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsRE4zLUh2VTUyQVdwalFqMERpMjFQVVFPMkNBNUMyXw@188.130.154.46.nip.io:7341#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29"
-    },
     {
       "type": "vless",
       "address": "195.135.252.28",
@@ -29,11 +16,31 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-2",
+      "original": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-1",
       "ip": "195.135.252.28",
       "country": "LV",
       "cdn": null,
-      "rebuilt": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-2"
+      "rebuilt": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-1"
+    },
+    {
+      "type": "vless",
+      "address": "194.195.95.247",
+      "port": "24527",
+      "id": "5ab66aba-6f8a-44d7-add2-f96f2f13b83d",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "network": "tcp",
+      "sni": "",
+      "host": "",
+      "security": "",
+      "flow": "",
+      "encryption": "mlkem768x25519plus.native.0rtt.lu6smxqztw39bp8laj64s57iasbr_punyyq7zbmh518",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://5ab66aba-6f8a-44d7-add2-f96f2f13b83d@194.195.95.247:24527?security=&encryption=mlkem768x25519plus.native.0rtt.lU6SmxQZTw39Bp8Laj64S57IaSBr_PUNyYQ7ZBmh518&headerType=none&type=tcp#vless-mlkem768x25519plus.native.0rtt.lu6smxqztw39bp8laj64s57iasbr_punyyq7zbmh518-tcp-LV%F0%9F%8C%90-2",
+      "ip": "194.195.95.247",
+      "country": "LV",
+      "cdn": null,
+      "rebuilt": "vless://5ab66aba-6f8a-44d7-add2-f96f2f13b83d@194.195.95.247:24527?security=&encryption=mlkem768x25519plus.native.0rtt.lU6SmxQZTw39Bp8Laj64S57IaSBr_PUNyYQ7ZBmh518&headerType=none&type=tcp#vless-mlkem768x25519plus.native.0rtt.lu6smxqztw39bp8laj64s57iasbr_punyyq7zbmh518-tcp-LV%F0%9F%8C%90-2"
     }
   ]
 }
