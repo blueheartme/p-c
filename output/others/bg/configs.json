@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T04:37:59.662359",
-  "count": 4,
+  "updated": "2026-12-30T15:47:09.219391",
+  "count": 5,
   "configs": [
     {
       "type": "vless",
@@ -24,23 +24,23 @@
     },
     {
       "type": "vless",
-      "address": "170.168.43.28",
+      "address": "45.137.201.245",
       "port": "443",
-      "id": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "name": "@i10VPN⁹",
+      "id": "06285b43-b428-4512-9e49-715154406d4a",
+      "name": "@filembad",
       "network": "tcp",
-      "sni": "betmenvpn.store",
-      "host": "",
+      "sni": "bl3-mwscloud.msemse.ru",
+      "host": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
       "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?security=reality&encryption=none&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=betmenvpn.store&sid=c8ac2d3510a3907b#vless-xtls-rprx-vision-tcp-reality-BG%F0%9F%8C%90-2",
-      "ip": "170.168.43.28",
+      "fingerprint": "chrome",
+      "original": "vless://06285b43-b428-4512-9e49-715154406d4a@45.137.201.245:443?security=reality&encryption=none&pbk=yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=bl3-mwscloud.msemse.ru&sid=bf1e9d96359b4450#vless-xtls-rprx-vision-tcp-reality-chrome-BG%F0%9F%8C%90-2",
+      "ip": "45.137.201.245",
       "country": "BG",
       "cdn": null,
-      "rebuilt": "vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?security=reality&encryption=none&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=betmenvpn.store&sid=c8ac2d3510a3907b#vless-xtls-rprx-vision-tcp-reality-BG%F0%9F%8C%90-2"
+      "rebuilt": "vless://06285b43-b428-4512-9e49-715154406d4a@45.137.201.245:443?security=reality&encryption=none&pbk=yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=bl3-mwscloud.msemse.ru&sid=bf1e9d96359b4450#vless-xtls-rprx-vision-tcp-reality-chrome-BG%F0%9F%8C%90-2"
     },
     {
       "type": "vless",
@@ -81,6 +81,26 @@
       "country": "BG",
       "cdn": null,
       "rebuilt": "vless://56795a1d-0ffd-464f-86fb-c5eddd3ecce0@p1real4.greewebservices.ir:1260?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=ios&type=tcp&sni=play.googleapis.com&sid=9b60d3#vless-tcp-reality-ios-BG%F0%9F%8C%90-4"
+    },
+    {
+      "type": "vless",
+      "address": "bl2-mwscloud.msemse.ru",
+      "port": "443",
+      "id": "06285b43-b428-4512-9e49-715154406d4a",
+      "name": "@proxy_kafee جاوید شاه 👑 3",
+      "network": "tcp",
+      "sni": "bl2-mwscloud.msemse.ru",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://06285b43-b428-4512-9e49-715154406d4a@bl2-mwscloud.msemse.ru:443?security=reality&encryption=none&pbk=0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=bl2-mwscloud.msemse.ru&sid=165392389d994467#vless-xtls-rprx-vision-tcp-reality-firefox-BG%F0%9F%8C%90-5",
+      "ip": "45.137.201.170",
+      "country": "BG",
+      "cdn": null,
+      "rebuilt": "vless://06285b43-b428-4512-9e49-715154406d4a@bl2-mwscloud.msemse.ru:443?security=reality&encryption=none&pbk=0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=bl2-mwscloud.msemse.ru&sid=165392389d994467#vless-xtls-rprx-vision-tcp-reality-firefox-BG%F0%9F%8C%90-5"
     }
   ]
 }

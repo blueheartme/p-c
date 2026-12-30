@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-30T04:37:59.636579",
-  "count": 1,
+  "updated": "2026-12-30T15:47:09.220144",
+  "count": 2,
   "configs": [
+    {
+      "type": "vless",
+      "address": "42.200.172.25",
+      "port": "443",
+      "id": "8f254442-d43d-4a79-b578-cf7aab67bfdc",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "network": "tcp",
+      "sni": "pypi.org",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://8f254442-d43d-4a79-b578-cf7aab67bfdc@42.200.172.25:443?security=reality&encryption=none&pbk=mb1UAAw_wH7JPdT8I5MJbxPrYRHW2zC1Fmxtez1-1EU&headerType=none&spx=%2F&type=tcp&sni=pypi.org&sid=a1369be7#vless-tcp-reality-HK%F0%9F%87%AD%F0%9F%87%B0-1",
+      "ip": "42.200.172.25",
+      "country": "HK",
+      "cdn": null,
+      "rebuilt": "vless://8f254442-d43d-4a79-b578-cf7aab67bfdc@42.200.172.25:443?security=reality&encryption=none&pbk=mb1UAAw_wH7JPdT8I5MJbxPrYRHW2zC1Fmxtez1-1EU&headerType=none&spx=%2F&type=tcp&sni=pypi.org&sid=a1369be7#vless-tcp-reality-HK%F0%9F%87%AD%F0%9F%87%B0-1"
+    },
     {
       "type": "trojan",
       "address": "219.79.214.159",
@@ -10,11 +30,11 @@
       "name": "Hong Kong Netvigator",
       "sni": "t.me%2Fripaojiedian",
       "host": "",
-      "original": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-1",
+      "original": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-2",
       "ip": "219.79.214.159",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-1"
+      "rebuilt": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-2"
     }
   ]
 }

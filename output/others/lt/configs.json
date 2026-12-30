@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T04:37:59.649106",
-  "count": 1,
+  "updated": "2026-12-30T15:47:09.208437",
+  "count": 2,
   "configs": [
     {
       "type": "vless",
@@ -21,6 +21,26 @@
       "country": "LT",
       "cdn": null,
       "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%8C%90-1"
+    },
+    {
+      "type": "vless",
+      "address": "sos.v4.rnpteam.com",
+      "port": "443",
+      "id": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
+      "name": "@ir_IRANy 🔸1",
+      "network": "ws",
+      "sni": "force-xn.xelfona.ir",
+      "host": "force-xn.xelfona.ir",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "",
+      "original": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&path=%2F&security=tls&encryption=none&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#vless-ws-tls-LT%F0%9F%8C%90-2",
+      "ip": "195.238.127.98",
+      "country": "LT",
+      "cdn": null,
+      "rebuilt": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&path=%2F&security=tls&encryption=none&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#vless-ws-tls-LT%F0%9F%8C%90-2"
     }
   ]
 }
