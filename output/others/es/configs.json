@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-29T16:09:12.013116",
+  "updated": "2026-12-30T04:37:59.639571",
   "count": 1,
   "configs": [
     {
-      "type": "ss",
-      "address": "108.181.121.170",
+      "type": "vless",
+      "address": "196.196.149.4",
       "port": "443",
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP",
+      "id": "55bd4521-3f45-4749-9855-6f37d0140984",
       "name": "@filembad",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#%40filembad",
-      "ip": "108.181.121.170",
+      "network": "grpc",
+      "sni": "ec5a2bg.es2.hopnode.icu",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?mode=gun&security=reality&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&fp=chrome&type=grpc&serviceName=fbff9296e4c2&sni=ec5a2bg.es2.hopnode.icu&sid=5bdc33e6167b1475#vless-grpc-reality-chrome-ES%F0%9F%8C%90-1",
+      "ip": "196.196.149.4",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#%40filembad"
+      "rebuilt": "vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?mode=gun&security=reality&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&fp=chrome&type=grpc&serviceName=fbff9296e4c2&sni=ec5a2bg.es2.hopnode.icu&sid=5bdc33e6167b1475#vless-grpc-reality-chrome-ES%F0%9F%8C%90-1"
     }
   ]
 }
