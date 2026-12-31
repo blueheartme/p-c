@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T21:45:58.285031",
-  "count": 2,
+  "updated": "2026-12-31T04:43:47.763480",
+  "count": 1,
   "configs": [
     {
       "type": "vless",
@@ -21,26 +21,6 @@
       "country": "EE",
       "cdn": null,
       "rebuilt": "vless://7b571245-ec1e-44b1-bb5a-f7c61157d2c4@201.7.25.208:443?security=reality&encryption=none&pbk=VfyS9hoKlYU2l3oZ-T6RN2JzjWgtrIC7-VjseHCeBGE&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=ee.api-yandex.net&sid=0f4dacf33211e04f#vless-xtls-rprx-vision-tcp-reality-qq-EE%F0%9F%8C%90-1"
-    },
-    {
-      "type": "vless",
-      "address": "196.196.148.85",
-      "port": "443",
-      "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "5d0319t.nl7.h1clayd.click",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "firefox",
-      "original": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.85:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=firefox&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp&headerType=none#vless-tcp-reality-firefox-EE%F0%9F%8C%90-2",
-      "ip": "196.196.148.85",
-      "country": "EE",
-      "cdn": null,
-      "rebuilt": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.85:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=firefox&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp&headerType=none#vless-tcp-reality-firefox-EE%F0%9F%8C%90-2"
     }
   ]
 }

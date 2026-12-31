@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-22T15:51:01.890756",
+  "updated": "2026-12-31T04:43:47.761475",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "rs2.univesalsrv.com",
+      "address": "150.40.126.61",
       "port": "443",
-      "id": "2f35965a-9a9b-45fd-ba32-987296dfb6be",
-      "name": "YFZ 336 @Outline_Vpn",
-      "network": "grpc",
-      "sni": "",
+      "id": "507138da-7e9c-45e5-b72c-2afacab290a5",
+      "name": "@filembad",
+      "network": "tcp",
+      "sni": "rs01.importmsk.org",
       "host": "",
       "security": "reality",
-      "flow": "",
+      "flow": "xtls-rprx-vision",
       "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@rs2.univesalsrv.com:443?mode=gun&security=reality&encryption=none&pbk=tL16MVY08r-7YDXb1_gxuBBWInpSFp97ZLJ_ax3R2iE&fp=chrome&type=grpc&serviceName=media.v1.ObjectService&sid=1469af2040b7c323#vless-grpc-reality-chrome-RS%F0%9F%8C%90-1",
-      "ip": "150.40.126.62",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.61:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=rs01.importmsk.org#vless-xtls-rprx-vision-tcp-reality-firefox-RS%F0%9F%8C%90-1",
+      "ip": "150.40.126.61",
       "country": "RS",
       "cdn": null,
-      "rebuilt": "vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@rs2.univesalsrv.com:443?mode=gun&security=reality&encryption=none&pbk=tL16MVY08r-7YDXb1_gxuBBWInpSFp97ZLJ_ax3R2iE&fp=chrome&type=grpc&serviceName=media.v1.ObjectService&sid=1469af2040b7c323#vless-grpc-reality-chrome-RS%F0%9F%8C%90-1"
+      "rebuilt": "vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.61:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=rs01.importmsk.org#vless-xtls-rprx-vision-tcp-reality-firefox-RS%F0%9F%8C%90-1"
     }
   ]
 }

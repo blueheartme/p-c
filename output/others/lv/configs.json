@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-30T21:45:58.286119",
-  "count": 2,
+  "updated": "2026-12-31T04:43:47.758712",
+  "count": 1,
   "configs": [
-    {
-      "type": "vless",
-      "address": "31.76.104.235",
-      "port": "11443",
-      "id": "9096a877-9676-4923-a4f9-e0e62bb3ccd2",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "104.165.205.10",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "firefox",
-      "original": "vless://9096a877-9676-4923-a4f9-e0e62bb3ccd2@31.76.104.235:11443?security=reality&encryption=none&pbk=v7mTeSeI2Wn2fz55BIikwcXvasry1oq_BC_bsf6OSSw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=104.165.205.10&sid=76a8cdb9262db20a#vless-xtls-rprx-vision-tcp-reality-firefox-LV%F0%9F%8C%90-1",
-      "ip": "31.76.104.235",
-      "country": "LV",
-      "cdn": null,
-      "rebuilt": "vless://9096a877-9676-4923-a4f9-e0e62bb3ccd2@31.76.104.235:11443?security=reality&encryption=none&pbk=v7mTeSeI2Wn2fz55BIikwcXvasry1oq_BC_bsf6OSSw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=104.165.205.10&sid=76a8cdb9262db20a#vless-xtls-rprx-vision-tcp-reality-firefox-LV%F0%9F%8C%90-1"
-    },
     {
       "type": "vless",
       "address": "195.135.252.28",
@@ -36,11 +16,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-2",
+      "original": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-1",
       "ip": "195.135.252.28",
       "country": "LV",
       "cdn": null,
-      "rebuilt": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-2"
+      "rebuilt": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%8C%90-1"
     }
   ]
 }
