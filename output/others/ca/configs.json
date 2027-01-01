@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T04:58:44.536840",
-  "count": 1,
+  "updated": "2027-01-01T16:17:33.699754",
+  "count": 2,
   "configs": [
     {
       "type": "vless",
@@ -21,6 +21,21 @@
       "country": "CA",
       "cdn": null,
       "rebuilt": "vless://f08dd7d5-13d4-4bfa-9796-248feb4d1796@aws21-d83b.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3D42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws21-d83b.ir-learn.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-1"
+    },
+    {
+      "type": "vmess",
+      "address": "ca.vpn.guardxvpn.com",
+      "port": "22000",
+      "id": "c1742547-b479-4af2-b037-af7756734ca3",
+      "name": "@filembad",
+      "network": "ws",
+      "host": "",
+      "sni": "",
+      "original": "vmess://eyJhZGQiOiJjYS52cG4uZ3VhcmR4dnBuLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJjMTc0MjU0Ny1iNDc5LTRhZjItYjAzNy1hZjc3NTY3MzRjYTMiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdnlub3gtY2Etdm1lc3MtODZjYzlhYWYiLCJwY3MiOiIiLCJwb3J0IjoiMjIwMDAiLCJwcyI6InZtZXNzLWF1dG8td3MtLS0tLUNB8J+HqPCfh6YtMiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "ip": "172.93.167.45",
+      "country": "CA",
+      "cdn": null,
+      "rebuilt": "vmess://eyJhZGQiOiJjYS52cG4uZ3VhcmR4dnBuLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJjMTc0MjU0Ny1iNDc5LTRhZjItYjAzNy1hZjc3NTY3MzRjYTMiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdnlub3gtY2Etdm1lc3MtODZjYzlhYWYiLCJwY3MiOiIiLCJwb3J0IjoiMjIwMDAiLCJwcyI6InZtZXNzLWF1dG8td3MtLS0tLUNB8J+HqPCfh6YtMiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ=="
     }
   ]
 }

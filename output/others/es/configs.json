@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T04:58:44.537912",
-  "count": 1,
+  "updated": "2027-01-01T16:17:33.698419",
+  "count": 2,
   "configs": [
     {
       "type": "ss",
@@ -14,6 +14,26 @@
       "country": "ES",
       "cdn": null,
       "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#YFZ%201072%20%40Outline_Vpn"
+    },
+    {
+      "type": "vless",
+      "address": "es1.efv.me",
+      "port": "443",
+      "id": "a44e64bc-72fb-41e6-97ac-54ab1b97d7b9",
+      "name": "@filembad",
+      "network": "xhttp",
+      "sni": "es1.efv.me",
+      "host": "es1.efv.me",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?mode=stream-one&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&security=tls&encryption=none&host=es1.efv.me&fp=chrome&type=xhttp&allowInsecure=0&sni=es1.efv.me#vless-xhttp-tls-chrome-ES%F0%9F%8C%90-2",
+      "ip": "157.228.69.154",
+      "country": "ES",
+      "cdn": null,
+      "rebuilt": "vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?mode=stream-one&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&security=tls&encryption=none&host=es1.efv.me&fp=chrome&type=xhttp&allowInsecure=0&sni=es1.efv.me#vless-xhttp-tls-chrome-ES%F0%9F%8C%90-2"
     }
   ]
 }

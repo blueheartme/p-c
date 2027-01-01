@@ -1,7 +1,22 @@
 {
-  "updated": "2027-01-01T04:58:44.532202",
+  "updated": "2027-01-01T16:17:33.707533",
   "count": 2,
   "configs": [
+    {
+      "type": "vmess",
+      "address": "154.47.19.26",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "YFZ 1106 @Outline_Vpn",
+      "network": "tcp",
+      "host": "",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUFU8J+HpvCfh7ktMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "ip": "154.47.19.26",
+      "country": "AT",
+      "cdn": null,
+      "rebuilt": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUFU8J+HpvCfh7ktMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
+    },
     {
       "type": "ss",
       "address": "152.53.1.57",
@@ -14,26 +29,6 @@
       "country": "AT",
       "cdn": null,
       "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#YFZ%201040%20%40Outline_Vpn"
-    },
-    {
-      "type": "vless",
-      "address": "154.47.19.26",
-      "port": "52014",
-      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "name": "@proxy_kafee 👑 🇦🇹 1",
-      "network": "tcp",
-      "sni": "cloudflare.com",
-      "host": "cloudflare.com",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "random",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@154.47.19.26:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=random&type=tcp&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5&insecure=0&flow=xtls-rprx-vision#vless-xtls-rprx-vision-tcp-reality-random-AT%F0%9F%87%A6%F0%9F%87%B9-2",
-      "ip": "154.47.19.26",
-      "country": "AT",
-      "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@154.47.19.26:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=random&type=tcp&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5&insecure=0&flow=xtls-rprx-vision#vless-xtls-rprx-vision-tcp-reality-random-AT%F0%9F%87%A6%F0%9F%87%B9-2"
     }
   ]
 }
