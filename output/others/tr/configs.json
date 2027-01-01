@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-31T21:40:53.727503",
-  "count": 4,
+  "updated": "2027-01-01T04:58:44.530203",
+  "count": 2,
   "configs": [
-    {
-      "type": "vless",
-      "address": "tr.subscriptionservice.ir",
-      "port": "8443",
-      "id": "8fe8e9d1-0767-42ad-8a9f-829954eaffe5",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "",
-      "host": "play.googleapis.com",
-      "security": "none",
-      "flow": "",
-      "encryption": "mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk",
-      "headerType": "http",
-      "fingerprint": "",
-      "original": "vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-1",
-      "ip": "107.161.174.229",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-1"
-    },
     {
       "type": "vless",
       "address": "206.1.98.213",
@@ -36,31 +16,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "firefox",
-      "original": "vless://4be71a5d-e218-4eff-9c03-314744957519@206.1.98.213:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tr01.importmsk.org#vless-xtls-rprx-vision-tcp-reality-firefox-TR%F0%9F%87%B9%F0%9F%87%B7-2",
+      "original": "vless://4be71a5d-e218-4eff-9c03-314744957519@206.1.98.213:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tr01.importmsk.org#vless-xtls-rprx-vision-tcp-reality-firefox-TR%F0%9F%87%B9%F0%9F%87%B7-1",
       "ip": "206.1.98.213",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://4be71a5d-e218-4eff-9c03-314744957519@206.1.98.213:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tr01.importmsk.org#vless-xtls-rprx-vision-tcp-reality-firefox-TR%F0%9F%87%B9%F0%9F%87%B7-2"
-    },
-    {
-      "type": "vless",
-      "address": "65.9.95.124",
-      "port": "443",
-      "id": "8b2768b4-6568-4bb5-a8eb-4f854e811447",
-      "name": "@filembad",
-      "network": "httpupgrade",
-      "sni": "d23br0fn2cyr09.cloudfront.net",
-      "host": "d23br0fn2cyr09.cloudfront.net",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://8b2768b4-6568-4bb5-a8eb-4f854e811447@65.9.95.124:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d23br0fn2cyr09.cloudfront.net&fp=chrome&type=httpupgrade&allowInsecure=0&sni=d23br0fn2cyr09.cloudfront.net#vless-httpupgrade-tls-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-3",
-      "ip": "65.9.95.124",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "vless://8b2768b4-6568-4bb5-a8eb-4f854e811447@65.9.95.124:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d23br0fn2cyr09.cloudfront.net&fp=chrome&type=httpupgrade&allowInsecure=0&sni=d23br0fn2cyr09.cloudfront.net#vless-httpupgrade-tls-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-3"
+      "rebuilt": "vless://4be71a5d-e218-4eff-9c03-314744957519@206.1.98.213:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tr01.importmsk.org#vless-xtls-rprx-vision-tcp-reality-firefox-TR%F0%9F%87%B9%F0%9F%87%B7-1"
     },
     {
       "type": "vless",
@@ -76,11 +36,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-4",
+      "original": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-2",
       "ip": "62.133.63.185",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-4"
+      "rebuilt": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-2"
     }
   ]
 }
