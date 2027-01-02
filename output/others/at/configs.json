@@ -1,22 +1,7 @@
 {
-  "updated": "2027-01-01T16:17:33.707533",
+  "updated": "2027-01-02T04:32:14.476319",
   "count": 2,
   "configs": [
-    {
-      "type": "vmess",
-      "address": "154.47.19.26",
-      "port": "11371",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "YFZ 1106 @Outline_Vpn",
-      "network": "tcp",
-      "host": "",
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUFU8J+HpvCfh7ktMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
-      "ip": "154.47.19.26",
-      "country": "AT",
-      "cdn": null,
-      "rebuilt": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUFU8J+HpvCfh7ktMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
-    },
     {
       "type": "ss",
       "address": "152.53.1.57",
@@ -29,6 +14,21 @@
       "country": "AT",
       "cdn": null,
       "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#YFZ%201040%20%40Outline_Vpn"
+    },
+    {
+      "type": "vmess",
+      "address": "154.47.19.26",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "YFZ 1106 @Outline_Vpn",
+      "network": "tcp",
+      "host": "",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUFU8J+HpvCfh7ktMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "ip": "154.47.19.26",
+      "country": "AT",
+      "cdn": null,
+      "rebuilt": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUFU8J+HpvCfh7ktMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
     }
   ]
 }

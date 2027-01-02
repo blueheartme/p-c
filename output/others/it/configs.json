@@ -1,46 +1,19 @@
 {
-  "updated": "2027-01-01T16:17:33.709567",
-  "count": 2,
+  "updated": "2027-01-02T04:32:14.498838",
+  "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "id3qqu.salamatradio.net",
-      "port": "443",
-      "id": "c62f6a70-7ac4-494b-a7ef-cefc34f049e1",
+      "type": "ss",
+      "address": "202.50.253.54",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "name": "@filembad",
-      "network": "tcp",
-      "sni": "addons.mozilla.org",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://c62f6a70-7ac4-494b-a7ef-cefc34f049e1@id3qqu.salamatradio.net:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=TJRqracyCHlLDWiQpw5y-g0gBKiF74ZWIvd3RqI4xRc&sid=243190b779550320#vless-xtls-rprx-vision-tcp-reality-chrome-IT%F0%9F%8C%90-1",
-      "ip": "57.131.42.171",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%40filembad",
+      "ip": "202.50.253.54",
       "country": "IT",
       "cdn": null,
-      "rebuilt": "vless://c62f6a70-7ac4-494b-a7ef-cefc34f049e1@id3qqu.salamatradio.net:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=TJRqracyCHlLDWiQpw5y-g0gBKiF74ZWIvd3RqI4xRc&sid=243190b779550320#vless-xtls-rprx-vision-tcp-reality-chrome-IT%F0%9F%8C%90-1"
-    },
-    {
-      "type": "vless",
-      "address": "id3qqu.salamatradio.net",
-      "port": "443",
-      "id": "8862b937-a1ef-42b2-9314-d8243706d0d0",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "addons.mozilla.org",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://8862b937-a1ef-42b2-9314-d8243706d0d0@id3qqu.salamatradio.net:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=TJRqracyCHlLDWiQpw5y-g0gBKiF74ZWIvd3RqI4xRc&sid=243190b779550320#vless-xtls-rprx-vision-tcp-reality-chrome-IT%F0%9F%8C%90-2",
-      "ip": "57.131.42.171",
-      "country": "IT",
-      "cdn": null,
-      "rebuilt": "vless://8862b937-a1ef-42b2-9314-d8243706d0d0@id3qqu.salamatradio.net:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=TJRqracyCHlLDWiQpw5y-g0gBKiF74ZWIvd3RqI4xRc&sid=243190b779550320#vless-xtls-rprx-vision-tcp-reality-chrome-IT%F0%9F%8C%90-2"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%40filembad"
     }
   ]
 }
