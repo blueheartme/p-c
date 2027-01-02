@@ -1,26 +1,45 @@
 {
-  "updated": "2026-12-26T14:37:42.104874",
-  "count": 1,
+  "updated": "2027-01-02T20:27:44.142904",
+  "count": 3,
   "configs": [
     {
-      "type": "vless",
-      "address": "150.95.109.109",
-      "port": "2086",
-      "id": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b",
+      "type": "ss",
+      "address": "103.186.154.186",
+      "port": "38388",
+      "method": "aes-256-cfb",
+      "password": "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV",
       "name": "@filembad",
-      "network": "",
-      "sni": "",
-      "host": "",
-      "security": "",
-      "flow": "",
-      "encryption": "",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#vless-tcp-VN%F0%9F%8C%90-1",
-      "ip": "150.95.109.109",
+      "original": "ss://YWVzLTI1Ni1jZmI6WG44aktkbURNMDBJZU8lIyQjZkpBTXRzRUFFVU9wSC9ZV1l0WXFERm5UMFNW@103.186.154.186:38388#%40filembad",
+      "ip": "103.186.154.186",
       "country": "VN",
       "cdn": null,
-      "rebuilt": "vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#vless-tcp-VN%F0%9F%8C%90-1"
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6WG44aktkbURNMDBJZU8lIyQjZkpBTXRzRUFFVU9wSC9ZV1l0WXFERm5UMFNW@103.186.154.186:38388#%40filembad"
+    },
+    {
+      "type": "ss",
+      "address": "103.186.154.252",
+      "port": "38388",
+      "method": "aes-256-cfb",
+      "password": "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV",
+      "name": "@filembad",
+      "original": "ss://YWVzLTI1Ni1jZmI6WG44aktkbURNMDBJZU8lIyQjZkpBTXRzRUFFVU9wSC9ZV1l0WXFERm5UMFNW@103.186.154.252:38388#%40filembad",
+      "ip": "103.186.154.252",
+      "country": "VN",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6WG44aktkbURNMDBJZU8lIyQjZkpBTXRzRUFFVU9wSC9ZV1l0WXFERm5UMFNW@103.186.154.252:38388#%40filembad"
+    },
+    {
+      "type": "ss",
+      "address": "103.186.154.56",
+      "port": "38388",
+      "method": "aes-256-cfb",
+      "password": "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV",
+      "name": "@filembad",
+      "original": "ss://YWVzLTI1Ni1jZmI6WG44aktkbURNMDBJZU8lIyQjZkpBTXRzRUFFVU9wSC9ZV1l0WXFERm5UMFNW@103.186.154.56:38388#%40filembad",
+      "ip": "103.186.154.56",
+      "country": "VN",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6WG44aktkbURNMDBJZU8lIyQjZkpBTXRzRUFFVU9wSC9ZV1l0WXFERm5UMFNW@103.186.154.56:38388#%40filembad"
     }
   ]
 }

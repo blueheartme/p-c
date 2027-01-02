@@ -1,20 +1,7 @@
 {
-  "updated": "2027-01-02T15:00:26.207012",
+  "updated": "2027-01-02T20:27:44.127853",
   "count": 4,
   "configs": [
-    {
-      "type": "ss",
-      "address": "fi-hs-006.superfast-vpn.com",
-      "port": "35264",
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "GsxW85//047TbNrdAEkiN4pqeU/vQBTFM/7azOHldxI=",
-      "name": "YFZ 1096 @Outline_Vpn",
-      "original": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0@fi-hs-006.superfast-vpn.com:35264#YFZ%201096%20%40Outline_Vpn",
-      "ip": "204.168.231.226",
-      "country": "FI",
-      "cdn": null,
-      "rebuilt": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0@fi-hs-006.superfast-vpn.com:35264#YFZ%201096%20%40Outline_Vpn"
-    },
     {
       "type": "vless",
       "address": "fi-hs-002.superfast-vpn.com",
@@ -29,31 +16,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://f3140068-90eb-429e-ad22-86844c02c149@fi-hs-002.superfast-vpn.com:443?security=reality&encryption=none&pbk=kM30Ll52VB0UECmMPVeh7M6TztabnVmCG9TAUrWE40U&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=74105510#vless-xtls-rprx-vision-tcp-reality-chrome-FI%F0%9F%87%AB%F0%9F%87%AE-2",
+      "original": "vless://f3140068-90eb-429e-ad22-86844c02c149@fi-hs-002.superfast-vpn.com:443?security=reality&encryption=none&pbk=kM30Ll52VB0UECmMPVeh7M6TztabnVmCG9TAUrWE40U&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=74105510#vless-xtls-rprx-vision-tcp-reality-chrome-FI%F0%9F%87%AB%F0%9F%87%AE-1",
       "ip": "2.29.15.198",
       "country": "FI",
       "cdn": null,
-      "rebuilt": "vless://f3140068-90eb-429e-ad22-86844c02c149@fi-hs-002.superfast-vpn.com:443?security=reality&encryption=none&pbk=kM30Ll52VB0UECmMPVeh7M6TztabnVmCG9TAUrWE40U&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=74105510#vless-xtls-rprx-vision-tcp-reality-chrome-FI%F0%9F%87%AB%F0%9F%87%AE-2"
-    },
-    {
-      "type": "vless",
-      "address": "143.246.201.99",
-      "port": "8446",
-      "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
-      "name": "YFZ 1127 @Outline_Vpn",
-      "network": "tcp",
-      "sni": "www.proserve.nl",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "firefox",
-      "original": "vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@143.246.201.99:8446?security=reality&encryption=none&pbk=GqsTslB2ay1iUS_FprIQ2lwelI5z96x_wExnU74dEgA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.proserve.nl&sid=cd3ade0b0177207c#vless-xtls-rprx-vision-tcp-reality-firefox-FI%F0%9F%87%AB%F0%9F%87%AE-3",
-      "ip": "143.246.201.99",
-      "country": "FI",
-      "cdn": null,
-      "rebuilt": "vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@143.246.201.99:8446?security=reality&encryption=none&pbk=GqsTslB2ay1iUS_FprIQ2lwelI5z96x_wExnU74dEgA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.proserve.nl&sid=cd3ade0b0177207c#vless-xtls-rprx-vision-tcp-reality-firefox-FI%F0%9F%87%AB%F0%9F%87%AE-3"
+      "rebuilt": "vless://f3140068-90eb-429e-ad22-86844c02c149@fi-hs-002.superfast-vpn.com:443?security=reality&encryption=none&pbk=kM30Ll52VB0UECmMPVeh7M6TztabnVmCG9TAUrWE40U&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=74105510#vless-xtls-rprx-vision-tcp-reality-chrome-FI%F0%9F%87%AB%F0%9F%87%AE-1"
     },
     {
       "type": "vless",
@@ -69,11 +36,44 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "chrome",
-      "original": "vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?mode=auto&path=%2Fxh&security=tls&encryption=none&insecure=0&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#vless-xhttp-tls-chrome-FI%F0%9F%87%AB%F0%9F%87%AE-4",
+      "original": "vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?mode=auto&path=%2Fxh&security=tls&encryption=none&insecure=0&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#vless-xhttp-tls-chrome-FI%F0%9F%87%AB%F0%9F%87%AE-2",
       "ip": "31.76.30.224",
       "country": "FI",
       "cdn": null,
-      "rebuilt": "vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?mode=auto&path=%2Fxh&security=tls&encryption=none&insecure=0&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#vless-xhttp-tls-chrome-FI%F0%9F%87%AB%F0%9F%87%AE-4"
+      "rebuilt": "vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?mode=auto&path=%2Fxh&security=tls&encryption=none&insecure=0&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#vless-xhttp-tls-chrome-FI%F0%9F%87%AB%F0%9F%87%AE-2"
+    },
+    {
+      "type": "ss",
+      "address": "fi-hs-006.superfast-vpn.com",
+      "port": "35264",
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "GsxW85//047TbNrdAEkiN4pqeU/vQBTFM/7azOHldxI=",
+      "name": "YFZ 1096 @Outline_Vpn",
+      "original": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0@fi-hs-006.superfast-vpn.com:35264#YFZ%201096%20%40Outline_Vpn",
+      "ip": "204.168.231.226",
+      "country": "FI",
+      "cdn": null,
+      "rebuilt": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0@fi-hs-006.superfast-vpn.com:35264#YFZ%201096%20%40Outline_Vpn"
+    },
+    {
+      "type": "vless",
+      "address": "143.246.201.99",
+      "port": "8446",
+      "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
+      "name": "YFZ 1127 @Outline_Vpn",
+      "network": "tcp",
+      "sni": "www.proserve.nl",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@143.246.201.99:8446?security=reality&encryption=none&pbk=GqsTslB2ay1iUS_FprIQ2lwelI5z96x_wExnU74dEgA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.proserve.nl&sid=cd3ade0b0177207c#vless-xtls-rprx-vision-tcp-reality-firefox-FI%F0%9F%87%AB%F0%9F%87%AE-4",
+      "ip": "143.246.201.99",
+      "country": "FI",
+      "cdn": null,
+      "rebuilt": "vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@143.246.201.99:8446?security=reality&encryption=none&pbk=GqsTslB2ay1iUS_FprIQ2lwelI5z96x_wExnU74dEgA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.proserve.nl&sid=cd3ade0b0177207c#vless-xtls-rprx-vision-tcp-reality-firefox-FI%F0%9F%87%AB%F0%9F%87%AE-4"
     }
   ]
 }
